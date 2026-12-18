@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Mohammed Bin Rashid Al Maktoum City District 11 на Flatmarket](https://flatmarket.ru/catalog/mokhammed-bin-rashid-siti/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Виллы в районе Mohammed Bin Rashid Al Maktoum City District 11](https://flatmarket.ru/catalog/villas/location_2_mohammed-bin-rashid-al-maktoum-city-district-11/).
+
 ## Цены сделок по типу жилья
 
 | Тип | Сделок | Медианная цена, AED | Медиана за кв. фут, AED | Доля строящегося, % |

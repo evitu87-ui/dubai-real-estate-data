@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Bluewaters Island на Flatmarket](https://flatmarket.ru/catalog/bluewaters/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе Bluewaters Island](https://flatmarket.ru/catalog/apartments/location_2_bluewaters-island/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Jumeirah Beach Residence на Flatmarket](https://flatmarket.ru/catalog/dzhumeyra-bich-rezidens/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Пентхаусы в районе Jumeirah Beach Residence](https://flatmarket.ru/catalog/penthouses/location_2_jumeirah-beach-residence/), [Гостиничные апартаменты в районе Jumeirah Beach Residence](https://flatmarket.ru/catalog/apartamenty-v-otele/location_2_jumeirah-beach-residence/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

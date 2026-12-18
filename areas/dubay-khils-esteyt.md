@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Dubai Hills Estate (DHE) на Flatmarket](https://flatmarket.ru/catalog/dubay-khils-esteyt/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе Dubai Hills Estate](https://flatmarket.ru/catalog/apartments/location_2_dubai-hills-estate/), [Виллы в районе Dubai Hills Estate](https://flatmarket.ru/catalog/villas/location_2_dubai-hills-estate/), [Таунхаусы в районе Dubai Hills Estate](https://flatmarket.ru/catalog/townhouses/location_2_dubai-hills-estate/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

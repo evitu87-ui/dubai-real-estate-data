@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Dubai Studio City на Flatmarket](https://flatmarket.ru/catalog/dubay-studio-siti/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе Dubai Studio City](https://flatmarket.ru/catalog/apartments/location_2_dubai-studio-city/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

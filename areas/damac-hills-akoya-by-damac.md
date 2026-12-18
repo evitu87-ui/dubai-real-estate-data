@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [DAMAC Hills (Akoya by DAMAC) на Flatmarket](https://flatmarket.ru/catalog/damac-hills-akoya-by-damac/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе DAMAC Hills](https://flatmarket.ru/catalog/apartments/location_2_damac-hills-akoya-by-damac/), [Виллы в районе DAMAC Hills](https://flatmarket.ru/catalog/villas/location_2_damac-hills-akoya-by-damac/), [Таунхаусы в районе DAMAC Hills](https://flatmarket.ru/catalog/townhouses/location_2_damac-hills-akoya-by-damac/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

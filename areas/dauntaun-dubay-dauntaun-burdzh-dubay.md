@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Downtown/Dubai на Flatmarket](https://flatmarket.ru/catalog/dauntaun-dubay-dauntaun-burdzh-dubay/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Пентхаусы в районе Downtown Dubai](https://flatmarket.ru/catalog/penthouses/location_2_downtown-dubai-/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

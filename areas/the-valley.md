@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [The Valley на Flatmarket](https://flatmarket.ru/catalog/the-valley/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Виллы в районе The Valley](https://flatmarket.ru/catalog/villas/location_2_the-valley/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

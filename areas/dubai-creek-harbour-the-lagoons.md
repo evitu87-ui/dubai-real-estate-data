@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Dubai Creek Harbour (The Lagoons) на Flatmarket](https://flatmarket.ru/catalog/dubai-creek-harbour-the-lagoons/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе Dubai Creek Harbour](https://flatmarket.ru/catalog/apartments/location_2_dubai-creek-harbour-the-lagoons/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

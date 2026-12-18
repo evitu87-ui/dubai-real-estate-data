@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Al Barari на Flatmarket](https://flatmarket.ru/catalog/al-barari/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Виллы в районе Al Barari](https://flatmarket.ru/catalog/villas/location_2_al-barari/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

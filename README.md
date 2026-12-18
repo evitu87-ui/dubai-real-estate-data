@@ -129,6 +129,64 @@
 | [Al Barsha](areas/al-barsha.md) | 55 | 2 791 548 | 1 800 | 90,9 |
 | [Al Barsha (I)](areas/al-barsha-i.md) | 55 | 2 791 548 | 1 800 | 90,9 |
 
+## Подборки объектов на Flatmarket
+
+Страницы каталога по типу жилья и району — с ценами сделок, объектами и ответами на частые вопросы.
+
+- [Квартиры в районе Al Furjan](https://flatmarket.ru/catalog/apartments/location_2_al-furjan/)
+- [Квартиры в районе Al Hamra Village](https://flatmarket.ru/catalog/apartments/location_2_al-hamra-village/)
+- [Квартиры в районе Al Sufouh](https://flatmarket.ru/catalog/apartments/location_2_al-sufouh/)
+- [Квартиры в районе Arabian Ranches 2](https://flatmarket.ru/catalog/apartments/location_2_arabian-ranches-2/)
+- [Квартиры в районе Arjan](https://flatmarket.ru/catalog/apartments/location_2_arjan/)
+- [Квартиры в районе Bluewaters Island](https://flatmarket.ru/catalog/apartments/location_2_bluewaters-island/)
+- [Квартиры в районе City Walk](https://flatmarket.ru/catalog/apartments/location_2_city-walk/)
+- [Квартиры в районе DAMAC Hills](https://flatmarket.ru/catalog/apartments/location_2_damac-hills-akoya-by-damac/)
+- [Квартиры в районе DAMAC Hills 2](https://flatmarket.ru/catalog/apartments/location_2_damac-hills-2-akoya/)
+- [Квартиры в районе Dubai Creek Harbour](https://flatmarket.ru/catalog/apartments/location_2_dubai-creek-harbour-the-lagoons/)
+- [Квартиры в районе Dubai Harbour](https://flatmarket.ru/catalog/apartments/location_2_dubai-harbour/)
+- [Квартиры в районе Dubai Hills Estate](https://flatmarket.ru/catalog/apartments/location_2_dubai-hills-estate/)
+- [Квартиры в районе Dubai Land](https://flatmarket.ru/catalog/apartments/location_2_dubai-land/)
+- [Квартиры в районе Dubai Production City Impz](https://flatmarket.ru/catalog/apartments/location_2_dubai-production-city-impz/)
+- [Квартиры в районе Dubai Studio City](https://flatmarket.ru/catalog/apartments/location_2_dubai-studio-city/)
+- [Квартиры в районе Jumeirah Village Circle](https://flatmarket.ru/catalog/apartments/location_2_jumeirah-village-circle-jvc/)
+- [Квартиры в районе Maritime City](https://flatmarket.ru/catalog/apartments/location_2_maritime-city/)
+- [Квартиры в районе Masdar City](https://flatmarket.ru/catalog/apartments/location_2_masdar-city/)
+- [Квартиры в районе Mina Al Arab](https://flatmarket.ru/catalog/apartments/location_2_mina-al-arab/)
+- [Квартиры в районе Saadiyat Island](https://flatmarket.ru/catalog/apartments/location_2_saadiyat-island/)
+- [Квартиры в районе Sobha Hartland](https://flatmarket.ru/catalog/apartments/location_2_sobha-hartland-mbr/)
+- [Квартиры в районе Sobha Hartland 2](https://flatmarket.ru/catalog/apartments/location_2_sobha-hartland-2/)
+- [Квартиры в районе Town Square](https://flatmarket.ru/catalog/apartments/location_2_town-square/)
+- [Квартиры в районе Yas Island](https://flatmarket.ru/catalog/apartments/location_2_yas-island/)
+- [Виллы в районе Al Barari](https://flatmarket.ru/catalog/villas/location_2_al-barari/)
+- [Виллы в районе DAMAC Hills](https://flatmarket.ru/catalog/villas/location_2_damac-hills-akoya-by-damac/)
+- [Виллы в районе DAMAC Hills 2](https://flatmarket.ru/catalog/villas/location_2_damac-hills-2-akoya/)
+- [Виллы в районе Damac Lagoons](https://flatmarket.ru/catalog/villas/location_2_damac-lagoons-al-hebiah-5/)
+- [Виллы в районе Dubai Hills Estate](https://flatmarket.ru/catalog/villas/location_2_dubai-hills-estate/)
+- [Виллы в районе Ghantoot](https://flatmarket.ru/catalog/villas/location_2_ghantoot/)
+- [Виллы в районе Mohammed Bin Rashid Al Maktoum City District 11](https://flatmarket.ru/catalog/villas/location_2_mohammed-bin-rashid-al-maktoum-city-district-11/)
+- [Виллы в районе Palm Jumeirah](https://flatmarket.ru/catalog/villas/location_2_palm-jumeirah/)
+- [Виллы в районе Saadiyat Island](https://flatmarket.ru/catalog/villas/location_2_saadiyat-island/)
+- [Виллы в районе Sharjah Garden City](https://flatmarket.ru/catalog/villas/location_2_sharjah-garden-city/)
+- [Виллы в районе Sobha Hartland 2](https://flatmarket.ru/catalog/villas/location_2_sobha-hartland-2/)
+- [Виллы в районе The Valley](https://flatmarket.ru/catalog/villas/location_2_the-valley/)
+- [Виллы в районе Tilal Al Ghaf](https://flatmarket.ru/catalog/villas/location_2_tilal-al-ghaf/)
+- [Таунхаусы в районе DAMAC Hills](https://flatmarket.ru/catalog/townhouses/location_2_damac-hills-akoya-by-damac/)
+- [Таунхаусы в районе DAMAC Hills 2](https://flatmarket.ru/catalog/townhouses/location_2_damac-hills-2-akoya/)
+- [Таунхаусы в районе Damac Lagoons](https://flatmarket.ru/catalog/townhouses/location_2_damac-lagoons-al-hebiah-5/)
+- [Таунхаусы в районе Dubai Hills Estate](https://flatmarket.ru/catalog/townhouses/location_2_dubai-hills-estate/)
+- [Таунхаусы в районе Nad Al Sheba](https://flatmarket.ru/catalog/townhouses/location_2_nad-al-sheba/)
+- [Таунхаусы в районе Palm Jumeirah](https://flatmarket.ru/catalog/townhouses/location_2_palm-jumeirah/)
+- [Пентхаусы в районе Business Bay](https://flatmarket.ru/catalog/penthouses/location_2_business-bay/)
+- [Пентхаусы в районе Downtown Dubai](https://flatmarket.ru/catalog/penthouses/location_2_downtown-dubai-/)
+- [Пентхаусы в районе Jumeirah Beach Residence](https://flatmarket.ru/catalog/penthouses/location_2_jumeirah-beach-residence/)
+- [Пентхаусы в районе Палм Джумейра](https://flatmarket.ru/catalog/penthouses/location_2_palm-jumeirah/)
+- [Гостиничные апартаменты в районе Business Bay](https://flatmarket.ru/catalog/apartamenty-v-otele/location_2_business-bay/)
+- [Гостиничные апартаменты в районе Jumeirah Beach Residence](https://flatmarket.ru/catalog/apartamenty-v-otele/location_2_jumeirah-beach-residence/)
+- [Гостиничные апартаменты в районе JVC](https://flatmarket.ru/catalog/apartamenty-v-otele/location_2_jumeirah-village-circle-jvc/)
+- [Гостиничные апартаменты в районе Palm Jumeirah](https://flatmarket.ru/catalog/apartamenty-v-otele/location_2_palm-jumeirah/)
+
+Разделы: [Квартиры в Дубае](https://flatmarket.ru/catalog/apartments-in-dubai/), [Виллы в Дубае](https://flatmarket.ru/catalog/villas-in-dubai/), [Таунхаусы в Дубае](https://flatmarket.ru/catalog/townhouses-in-dubai/), [Пентхаусы в Дубае](https://flatmarket.ru/catalog/penthouses-in-dubai/), [Рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/), [Глоссарий недвижимости ОАЭ](https://flatmarket.ru/catalog/glossariy-nedvizhimosti-oae/).
+
 ## Файлы данных
 
 - [`areas-sales-2026.csv`](data/dubai/areas-sales-2026.csv) — Сделки купли-продажи по районам Дубая: число сделок, объём, медианная цена, медиана за кв. фут, доля строящегося жилья (75 строк)

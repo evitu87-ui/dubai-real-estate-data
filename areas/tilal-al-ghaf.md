@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Tilal Al Ghaf на Flatmarket](https://flatmarket.ru/catalog/tilal-al-ghaf/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Виллы в районе Tilal Al Ghaf](https://flatmarket.ru/catalog/villas/location_2_tilal-al-ghaf/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

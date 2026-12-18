@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Sobha Hartland 2 на Flatmarket](https://flatmarket.ru/catalog/sobha-hartland-2/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе Sobha Hartland 2](https://flatmarket.ru/catalog/apartments/location_2_sobha-hartland-2/), [Виллы в районе Sobha Hartland 2](https://flatmarket.ru/catalog/villas/location_2_sobha-hartland-2/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

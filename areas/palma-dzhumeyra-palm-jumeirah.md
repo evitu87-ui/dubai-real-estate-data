@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Palm Jumeirah на Flatmarket](https://flatmarket.ru/catalog/palma-dzhumeyra-palm-jumeirah/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Виллы в районе Palm Jumeirah](https://flatmarket.ru/catalog/villas/location_2_palm-jumeirah/), [Таунхаусы в районе Palm Jumeirah](https://flatmarket.ru/catalog/townhouses/location_2_palm-jumeirah/), [Пентхаусы в районе Палм Джумейра](https://flatmarket.ru/catalog/penthouses/location_2_palm-jumeirah/), [Гостиничные апартаменты в районе Palm Jumeirah](https://flatmarket.ru/catalog/apartamenty-v-otele/location_2_palm-jumeirah/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

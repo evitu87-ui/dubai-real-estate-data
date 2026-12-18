@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Jumeirah Village Circle (JVC) на Flatmarket](https://flatmarket.ru/catalog/dzhumeyra-villadzh-serkl/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе Jumeirah Village Circle](https://flatmarket.ru/catalog/apartments/location_2_jumeirah-village-circle-jvc/), [Гостиничные апартаменты в районе JVC](https://flatmarket.ru/catalog/apartamenty-v-otele/location_2_jumeirah-village-circle-jvc/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

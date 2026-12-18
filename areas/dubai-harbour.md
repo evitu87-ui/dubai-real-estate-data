@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Dubai Harbour на Flatmarket](https://flatmarket.ru/catalog/dubai-harbour/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе Dubai Harbour](https://flatmarket.ru/catalog/apartments/location_2_dubai-harbour/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

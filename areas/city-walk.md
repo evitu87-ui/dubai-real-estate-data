@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [City Walk на Flatmarket](https://flatmarket.ru/catalog/city-walk/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе City Walk](https://flatmarket.ru/catalog/apartments/location_2_city-walk/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

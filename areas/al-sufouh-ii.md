@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Al Sufouh (II) на Flatmarket](https://flatmarket.ru/catalog/al-sufouh-ii/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе Al Sufouh](https://flatmarket.ru/catalog/apartments/location_2_al-sufouh/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

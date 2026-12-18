@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Damac Lagoons (Al Hebiah 5) на Flatmarket](https://flatmarket.ru/catalog/al-hebiah-5/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Виллы в районе Damac Lagoons](https://flatmarket.ru/catalog/villas/location_2_damac-lagoons-al-hebiah-5/), [Таунхаусы в районе Damac Lagoons](https://flatmarket.ru/catalog/townhouses/location_2_damac-lagoons-al-hebiah-5/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

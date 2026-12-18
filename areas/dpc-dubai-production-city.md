@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [DPC (Dubai Production City) на Flatmarket](https://flatmarket.ru/catalog/dpc-dubai-production-city/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе Dubai Production City Impz](https://flatmarket.ru/catalog/apartments/location_2_dubai-production-city-impz/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

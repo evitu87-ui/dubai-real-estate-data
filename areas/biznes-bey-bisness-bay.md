@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Business Bay на Flatmarket](https://flatmarket.ru/catalog/biznes-bey-bisness-bay/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Пентхаусы в районе Business Bay](https://flatmarket.ru/catalog/penthouses/location_2_business-bay/), [Гостиничные апартаменты в районе Business Bay](https://flatmarket.ru/catalog/apartamenty-v-otele/location_2_business-bay/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

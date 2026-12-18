@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Sobha Hartland (MBR) на Flatmarket](https://flatmarket.ru/catalog/sobha-hartland-mbr/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе Sobha Hartland](https://flatmarket.ru/catalog/apartments/location_2_sobha-hartland-mbr/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Al Furjan на Flatmarket](https://flatmarket.ru/catalog/al-furjan/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе Al Furjan](https://flatmarket.ru/catalog/apartments/location_2_al-furjan/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

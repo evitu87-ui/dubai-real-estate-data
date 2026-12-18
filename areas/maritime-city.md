@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Maritime City на Flatmarket](https://flatmarket.ru/catalog/maritime-city/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Квартиры в районе Maritime City](https://flatmarket.ru/catalog/apartments/location_2_maritime-city/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |

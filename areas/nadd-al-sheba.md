@@ -4,6 +4,8 @@
 
 Объекты, карта и подробный разбор района — на странице [Nad Al Sheba на Flatmarket](https://flatmarket.ru/catalog/nadd-al-sheba/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
+Подборки объектов на Flatmarket: [Таунхаусы в районе Nad Al Sheba](https://flatmarket.ru/catalog/townhouses/location_2_nad-al-sheba/).
+
 ## Цены сделок по числу спален, AED
 
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |
