@@ -216,12 +216,13 @@
 - [`market-sales-by-bedrooms-2026.csv`](data/dubai/market-sales-by-bedrooms-2026.csv) — Рынок Дубая: цены сделок по числу спален (5 строк)
 - [`market-rent-by-bedrooms-2026.csv`](data/dubai/market-rent-by-bedrooms-2026.csv) — Рынок Дубая: годовая аренда по числу спален (Ejari) (5 строк)
 - [`complexes.csv`](data/uae/complexes.csv) — Жилые комплексы ОАЭ в каталоге Flatmarket: эмират, район, ближайшая станция метро и расстояние, цена от (3135 строк)
+- [`articles.csv`](guides/articles.csv) — Новости, гайды и аналитика Flatmarket: заголовок, рубрика, дата, краткое описание, картинка, ссылка (319 строк)
 
 Описание полей — в [datapackage.json](datapackage.json). Методика — в [METHODOLOGY.md](METHODOLOGY.md).
 
 ## Гайды и аналитика
 
-[Каталог материалов Flatmarket](guides/README.md): 395 публикаций — исследования рынка, гайды покупателя, резидентство и визы, жизнь в ОАЭ. Полные тексты — на [flatmarket.ru](https://flatmarket.ru/news/).
+[Новости, гайды и аналитика Flatmarket](guides/README.md): 319 публикаций с кратким описанием — исследования рынка, гайды покупателя, резидентство и визы, жизнь в ОАЭ. Полные тексты — на [flatmarket.ru](https://flatmarket.ru/news/).
 
 ## Как ссылаться
 

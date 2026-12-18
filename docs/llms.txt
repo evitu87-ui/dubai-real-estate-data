@@ -15,6 +15,7 @@
 - [market-sales-by-bedrooms-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/market-sales-by-bedrooms-2026.csv): Рынок Дубая: цены сделок по числу спален
 - [market-rent-by-bedrooms-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/market-rent-by-bedrooms-2026.csv): Рынок Дубая: годовая аренда по числу спален (Ejari)
 - [complexes.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/uae/complexes.csv): Жилые комплексы ОАЭ в каталоге Flatmarket: эмират, район, ближайшая станция метро и расстояние, цена от
+- [articles.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/guides/articles.csv): Новости, гайды и аналитика Flatmarket: заголовок, рубрика, дата, краткое описание, картинка, ссылка
 
 ## Районы
 - [Madinat Al Mataar (I)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/madinat-al-mataar-i.html): 14 512 сделок, медиана 982 500 AED, 1 662 AED/кв. фут
@@ -153,7 +154,8 @@
 - [Таунхаусы в Дубае](https://flatmarket.ru/catalog/townhouses-in-dubai/)
 - [Пентхаусы в Дубае](https://flatmarket.ru/catalog/penthouses-in-dubai/)
 - [Глоссарий недвижимости ОАЭ](https://flatmarket.ru/catalog/glossariy-nedvizhimosti-oae/)
-- [Каталог гайдов, исследований и аналитики](https://github.com/evitu87-ui/dubai-real-estate-data/blob/main/guides/README.md)
+- [Новости, гайды и аналитика: 319 публикаций с описаниями](https://evitu87-ui.github.io/dubai-real-estate-data/guides/)
+- [Лента последних публикаций (Atom)](https://evitu87-ui.github.io/dubai-real-estate-data/feed.xml)
 
 ## Эмираты, застройщики, метро
 - [Дубай: районы и комплексы](https://evitu87-ui.github.io/dubai-real-estate-data/emirates/dubai.html)

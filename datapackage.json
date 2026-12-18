@@ -473,6 +473,42 @@
      }
     ]
    }
+  },
+  {
+   "name": "articles",
+   "path": "guides/articles.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Новости, гайды и аналитика Flatmarket: заголовок, рубрика, дата, краткое описание, картинка, ссылка",
+   "schema": {
+    "fields": [
+     {
+      "name": "title",
+      "description": ""
+     },
+     {
+      "name": "category",
+      "description": ""
+     },
+     {
+      "name": "date",
+      "description": ""
+     },
+     {
+      "name": "description",
+      "description": ""
+     },
+     {
+      "name": "image",
+      "description": ""
+     },
+     {
+      "name": "url",
+      "description": ""
+     }
+    ]
+   }
   }
  ]
 }
