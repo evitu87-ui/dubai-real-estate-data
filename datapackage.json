@@ -435,6 +435,42 @@
    }
   },
   {
+   "name": "catalog-collections",
+   "path": "data/uae/catalog-collections.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Подборки каталога Flatmarket: тип жилья × район / город / спальни / застройщик",
+   "schema": {
+    "fields": [
+     {
+      "name": "name",
+      "description": "Название района или застройщика"
+     },
+     {
+      "name": "group",
+      "description": ""
+     },
+     {
+      "name": "target_phrase",
+      "description": ""
+     },
+     {
+      "name": "objects",
+      "description": ""
+     },
+     {
+      "name": "description",
+      "description": ""
+     },
+     {
+      "name": "flatmarket_url",
+      "description": "Страница на flatmarket.ru"
+     }
+    ]
+   }
+  },
+  {
    "name": "complexes",
    "path": "data/uae/complexes.csv",
    "format": "csv",

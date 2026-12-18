@@ -145,6 +145,7 @@
 - [Карта метро Дубая](https://flatmarket.ru/catalog/metro/)
 - [Карта шума от самолётов: Дубай, Абу-Даби, Шарджа](https://flatmarket.ru/catalog/shum/)
 - [Все жилые комплексы каталога](data/uae/complexes.csv) — 3 135 объектов
+- [Подборки каталога: тип жилья × район, город, спальни](combos/README.md) — 237 страниц
 
 ## Подборки объектов на Flatmarket
 
@@ -215,14 +216,15 @@
 - [`market-monthly-2026.csv`](data/dubai/market-monthly-2026.csv) — Рынок Дубая по месяцам: число сделок, объём, сделки со строящимся жильём (11 строк)
 - [`market-sales-by-bedrooms-2026.csv`](data/dubai/market-sales-by-bedrooms-2026.csv) — Рынок Дубая: цены сделок по числу спален (5 строк)
 - [`market-rent-by-bedrooms-2026.csv`](data/dubai/market-rent-by-bedrooms-2026.csv) — Рынок Дубая: годовая аренда по числу спален (Ejari) (5 строк)
+- [`catalog-collections.csv`](data/uae/catalog-collections.csv) — Подборки каталога Flatmarket: тип жилья × район / город / спальни / застройщик (237 строк)
 - [`complexes.csv`](data/uae/complexes.csv) — Жилые комплексы ОАЭ в каталоге Flatmarket: эмират, район, ближайшая станция метро и расстояние, цена от (3135 строк)
-- [`articles.csv`](guides/articles.csv) — Новости, гайды и аналитика Flatmarket: заголовок, рубрика, дата, краткое описание, картинка, ссылка (319 строк)
+- [`articles.csv`](guides/articles.csv) — Новости, гайды и аналитика Flatmarket: заголовок, рубрика, дата, краткое описание, картинка, ссылка (331 строк)
 
 Описание полей — в [datapackage.json](datapackage.json). Методика — в [METHODOLOGY.md](METHODOLOGY.md).
 
 ## Гайды и аналитика
 
-[Новости, гайды и аналитика Flatmarket](guides/README.md): 319 публикаций с кратким описанием — исследования рынка, гайды покупателя, резидентство и визы, жизнь в ОАЭ. Полные тексты — на [flatmarket.ru](https://flatmarket.ru/news/).
+[Новости, гайды и аналитика Flatmarket](guides/README.md): 331 публикаций с кратким описанием — исследования рынка, гайды покупателя, резидентство и визы, жизнь в ОАЭ. Полные тексты — на [flatmarket.ru](https://flatmarket.ru/news/).
 
 ## Как ссылаться
 

@@ -14,6 +14,7 @@
 - [market-monthly-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/market-monthly-2026.csv): Рынок Дубая по месяцам: число сделок, объём, сделки со строящимся жильём
 - [market-sales-by-bedrooms-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/market-sales-by-bedrooms-2026.csv): Рынок Дубая: цены сделок по числу спален
 - [market-rent-by-bedrooms-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/market-rent-by-bedrooms-2026.csv): Рынок Дубая: годовая аренда по числу спален (Ejari)
+- [catalog-collections.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/uae/catalog-collections.csv): Подборки каталога Flatmarket: тип жилья × район / город / спальни / застройщик
 - [complexes.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/uae/complexes.csv): Жилые комплексы ОАЭ в каталоге Flatmarket: эмират, район, ближайшая станция метро и расстояние, цена от
 - [articles.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/guides/articles.csv): Новости, гайды и аналитика Flatmarket: заголовок, рубрика, дата, краткое описание, картинка, ссылка
 
@@ -154,7 +155,7 @@
 - [Таунхаусы в Дубае](https://flatmarket.ru/catalog/townhouses-in-dubai/)
 - [Пентхаусы в Дубае](https://flatmarket.ru/catalog/penthouses-in-dubai/)
 - [Глоссарий недвижимости ОАЭ](https://flatmarket.ru/catalog/glossariy-nedvizhimosti-oae/)
-- [Новости, гайды и аналитика: 319 публикаций с описаниями](https://evitu87-ui.github.io/dubai-real-estate-data/guides/)
+- [Новости, гайды и аналитика: 331 публикаций с описаниями](https://evitu87-ui.github.io/dubai-real-estate-data/guides/)
 - [Лента последних публикаций (Atom)](https://evitu87-ui.github.io/dubai-real-estate-data/feed.xml)
 
 ## Эмираты, застройщики, метро
