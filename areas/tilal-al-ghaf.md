@@ -35,6 +35,23 @@
 | 3 спальни | 496 | 170 000 | 193 423 | 230 000 |
 | 4+ спален | 712 | 220 000 | 340 000 | 700 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Таунхаусы Aura](https://flatmarket.ru/catalog/townhouses/taunkhausy-aura/) — от 1 900 000 AED
+- [Виллы Elan Tilal Al Ghaf](https://flatmarket.ru/catalog/completed-complexes-in-dubai/villa-v-elan-tilal-al-ghaf/) — от 2 499 900 AED
+- [Таунхаусы Aura Tilal Al Ghaf](https://flatmarket.ru/catalog/townhouses/taunkhausy-aura-v-tilal-al-ghaf/) — от 2 800 000 AED
+- [Виллы Harmony 2](https://flatmarket.ru/catalog/villas/villy-harmony-2/) — от 3 400 000 AED
+- [Виллы Harmony Tilal Al Ghaf](https://flatmarket.ru/catalog/villas/villy-harmony-v-tilal-al-ghaf/) — от 4 650 000 AED
+- [Виллы Аmara](https://flatmarket.ru/catalog/new/villy-amara/) — от 6 700 000 AED
+- [Виллы Alaya](https://flatmarket.ru/catalog/new/villy-alaya/) — от 6 800 000 AED
+- [Таунхаусы Plagette 32](https://flatmarket.ru/catalog/new/taunkhausy-plagette-32/) — от 7 500 000 AED
+- [Виллы Calia Beach Collection](https://flatmarket.ru/catalog/new/villy-calia-beach-collection/) — от 18 500 000 AED
+- [Виллы Elysian Mansions by Majid Al Futtaim](https://flatmarket.ru/catalog/new/villy-elysian-mansions-by-majid-al-futtaim/) — от 23 900 000 AED
+- [Виллы BO MONDE at Tilal Al Ghaf](https://flatmarket.ru/catalog/tilal-al-ghaf/villy-bo-monde-at-tilal-al-ghaf/) — от 32 000 000 AED
+- [Виллы Lanai Islands](https://flatmarket.ru/catalog/new/villy-lanai-islands/) — от 71 500 000 AED
+- [Виллы Alaya Beach](https://flatmarket.ru/catalog/villas/villy-alaya-beach/)
+- [Виллы Alaya Gardens](https://flatmarket.ru/catalog/villas/villy-alaya-gardens/)
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Hebiah Fourth, Tilal Al Ghaf.
 
 [← Все районы](../README.md#районы)

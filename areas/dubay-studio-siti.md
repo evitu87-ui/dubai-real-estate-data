@@ -38,6 +38,19 @@
 | 2 спальни | 284 | 77 300 | 88 000 | 118 000 |
 | 3 спальни | 20 | 96 750 | 110 000 | 134 130 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Studio 101](https://flatmarket.ru/catalog/completed-complexes/kvartiry-studio-101/) — от 320 000 AED
+- [Квартиры Glitz Residence 2](https://flatmarket.ru/catalog/completed-complexes/kvartiry-glitz-residence-2/) — от 410 000 AED
+- [Квартиры Samana Golf Avenue](https://flatmarket.ru/catalog/new/kvartiry-samana-golf-avenue/) — от 425 000 AED
+- [Квартиры Glitz 3](https://flatmarket.ru/catalog/completed-complexes/kvartiry-glitz-3/) — от 450 000 AED
+- [Квартиры Samana Santorini](https://flatmarket.ru/catalog/new/kvartiry-samana-santorini/) — от 469 000 AED
+- [Квартиры Taaleem Residence](https://flatmarket.ru/catalog/completed-complexes/kvartiry-taaleem-residence/) — от 500 000 AED
+- [Квартиры Samana Mykonos](https://flatmarket.ru/catalog/apartments/kvartiry-samana-mykonos/) — от 710 000 AED
+- [Квартиры Beach Oasis 1 and 2](https://flatmarket.ru/catalog/new/kvartiry-beach-oasis-1-and-2/) — от 881 000 AED
+- [Квартиры Arisha Terraces](https://flatmarket.ru/catalog/new/kvartiry-arisha-terraces/) — от 906 000 AED
+- [Квартиры Glitz 1](https://flatmarket.ru/catalog/completed-complexes/kvartiry-glitz-1/) — от 1 000 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Hebiah Second, Dubai Studio City.
 
 [← Все районы](../README.md#районы)

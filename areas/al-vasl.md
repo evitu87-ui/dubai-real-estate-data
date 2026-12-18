@@ -38,6 +38,20 @@
 | 3 спальни | 242 | 235 029 | 302 500 | 425 879 |
 | 4+ спален | 42 | 245 269 | 376 181 | 549 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры 1 Residences](https://flatmarket.ru/catalog/completed-complexes/kvartiry-1-residences/) — от 1 738 000 AED
+- [Квартиры Canal Front Residence](https://flatmarket.ru/catalog/new/kvartiry-canal-front-residences/) — от 2 314 000 AED
+- [Квартиры Canal Front Residences 3 and 4](https://flatmarket.ru/catalog/completed-complexes/kvartiry-canal-front-residences-3-and-4/) — от 2 693 000 AED
+- [Квартиры Safa One de Grisogono](https://flatmarket.ru/catalog/completed-complexes/kvartiry-safa-one-de-grisogono/) — от 3 017 000 AED
+- [Квартиры Eden House The Canal](https://flatmarket.ru/catalog/new/kvartiry-eden-house-the-canal/) — от 3 331 000 AED
+- [Квартиры Eden House The Park](https://flatmarket.ru/catalog/new/kvartiry-eden-house-the-park/) — от 7 087 735 AED
+- [Квартиры Aire Residence Dubai](https://flatmarket.ru/catalog/new/kvartiry-aire-residence-dubai/) — от 8 220 962 AED
+- [Квартиры Muraba Veil](https://flatmarket.ru/catalog/new/kvartiry-muraba-veil/) — от 17 700 000 AED
+- [Пентхаусы Mr.C Residence Jumeirah](https://flatmarket.ru/catalog/penthouses-in-dubai/pentkhausy-mr-c-residence-jumeirah/) — от 18 472 000 AED
+- [Квартиры Cavalli Couture](https://flatmarket.ru/catalog/completed-complexes/kvartiry-cavalli-couture/) — от 22 188 000 AED
+- [Пентхаусы The Melgrano Jumeirah](https://flatmarket.ru/catalog/penthouses-in-dubai/pentkhausy-the-melgrano-jumeirah/) — от 35 000 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–15.12.2026. Зоны DLD в расчёте: Al Wasl.
 
 [← Все районы](../README.md#районы)

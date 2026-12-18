@@ -38,6 +38,31 @@
 | 3 спальни | 184 | 145 390 | 250 000 | 419 235 |
 | 4+ спален | 162 | 380 500 | 600 000 | 2 036 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Alandalus Apartments](https://flatmarket.ru/catalog/completed-complexes/kvartiry-alandalus-apartments/) — от 1 065 000 AED
+- [Виллы Whispering Pines](https://flatmarket.ru/catalog/villas/villy-whispering-pines/) — от 3 200 000 AED
+- [Таунхаусы Jasmine Lane By Elie Saab at Jumeirah Golf Estate](https://flatmarket.ru/catalog/townhouses/taunkhausy-jasmine-lane-by-elie-saab-at-jumeirah-golf-estate/) — от 3 619 000 AED
+- [Виллы Jouri Hills at Jumeirah Golf Estate](https://flatmarket.ru/catalog/townhouses/jouri-hills-at-jumeirah-golf-estate/) — от 3 999 000 AED
+- [Виллы The Sundials](https://flatmarket.ru/catalog/villas/villy-the-sundials/) — от 4 000 000 AED
+- [Виллы Lime Tree Valley](https://flatmarket.ru/catalog/villas/villy-lime-tree-valley/) — от 4 250 000 AED
+- [Виллы Wildflower](https://flatmarket.ru/catalog/villas/villy-wildflower/) — от 5 000 000 AED
+- [Виллы Pinewood Estate Homes at Jumeirah Golf Estate](https://flatmarket.ru/catalog/villas/villy-pinewood-estate-homes-at-jumeirah-golf-estate/) — от 5 600 000 AED
+- [Виллы The next chapter at Jumeirah Golf Estates](https://flatmarket.ru/catalog/villas/villy-the-next-chapter-at-jumeirah-golf-estates/) — от 5 600 000 AED
+- [Таунхаусы The Next Chapter - Pinewood Village](https://flatmarket.ru/catalog/new/taunkhausy-the-next-chapter-pinewood-village/) — от 5 678 777 AED
+- [Виллы Orange Lake](https://flatmarket.ru/catalog/villas/villy-orange-lake/) — от 5 990 000 AED
+- [Виллы D-Villas at Jumeirah Golf Estate](https://flatmarket.ru/catalog/villas/villy-d-villas-at-jumeirah-golf-estate/) — от 6 000 000 AED
+- [Виллы Flame Tree Ridge](https://flatmarket.ru/catalog/villas/villy-flame-tree-ridge/) — от 6 900 000 AED
+- [Виллы D Villas](https://flatmarket.ru/catalog/new/villy-d-villas/) — от 7 211 860 AED
+- [Виллы Sienna Views](https://flatmarket.ru/catalog/villas/villy-sienna-views/) — от 9 000 000 AED
+- [Виллы Royal Golf](https://flatmarket.ru/catalog/villas/villy-royal-golf/) — от 9 800 000 AED
+- [Виллы Terra Golf Collection Phase 2](https://flatmarket.ru/catalog/new/villy-terra-golf-collection-phase-2/) — от 11 497 500 AED
+- [Виллы Ashwood Estates at Jumeirah Golf Estate](https://flatmarket.ru/catalog/villas/villy-ashwood-estates-at-jumeirah-golf-estate/) — от 11 800 000 AED
+- [Виллы Cedarwood Estates at Jumeirah Golf Estate](https://flatmarket.ru/catalog/new/villy-cedarwood-estates-at-jumeirah-golf-estate/) — от 12 795 000 AED
+- [Виллы Signature Mansions](https://flatmarket.ru/catalog/villas/villy-signature-mansions/) — от 18 500 000 AED
+- [Виллы Redwood Avenue](https://flatmarket.ru/catalog/villas/villy-redwood-avenue/) — от 20 850 000 AED
+- [Виллы Olive Point](https://flatmarket.ru/catalog/villas/villy-olive-point/)
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Jumeirah Golf, Me'aisem First.
 
 [← Все районы](../README.md#районы)

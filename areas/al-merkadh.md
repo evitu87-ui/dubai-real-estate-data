@@ -40,6 +40,10 @@
 | 3 спальни | 407 | 115 000 | 180 000 | 240 000 |
 | 4+ спален | 368 | 240 000 | 700 000 | 1 500 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Coralis Residences](https://flatmarket.ru/catalog/new/kvartiry-coralis-residences/) — от 1 950 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Merkadh.
 
 [← Все районы](../README.md#районы)

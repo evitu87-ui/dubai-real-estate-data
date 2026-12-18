@@ -38,6 +38,32 @@
 | 2 спальни | 584 | 160 000 | 200 000 | 285 000 |
 | 3 спальни | 175 | 264 000 | 350 000 | 456 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Marina Sands at Emaar Beachfront](https://flatmarket.ru/catalog/apartments/kvartiry-marina-sands/) — от 1 686 888 AED
+- [Квартиры Palace Beach Residences by Emaar](https://flatmarket.ru/catalog/completed-complexes/kvartiry-palace-beach-residences-by-emaar/) — от 1 700 000 AED
+- [Квартиры Beach Isle Emaar Beachfront](https://flatmarket.ru/catalog/completed-complexes/kvartiry-beach-isle/) — от 1 954 888 AED
+- [Квартиры Beach Mansion Emaar Beachfront](https://flatmarket.ru/catalog/new/kvartiry-beach-mansion/) — от 1 993 888 AED
+- [Квартиры Beach Vista Tower](https://flatmarket.ru/catalog/completed-complexes/kvartiry-beach-vista-tower/) — от 2 212 888 AED
+- [Квартиры Address Residence The Bay](https://flatmarket.ru/catalog/new/kvartiry-address-residence-the-bay/) — от 2 700 000 AED
+- [Квартиры Seapoint at Emaar Beachfront](https://flatmarket.ru/catalog/new/kvartiry-v-seapoint-emaar-beachfront/) — от 2 700 000 AED
+- [Квартиры Damac Bay Cavalli Towers Dubai Harbour](https://flatmarket.ru/catalog/new/kvartiry-v-damac-cavalli-towers-dubai-harbour/) — от 2 900 000 AED
+- [Квартиры Beachgate by Address ](https://flatmarket.ru/catalog/new/kvartiry-v-beachgate-by-address-/) — от 2 970 000 AED
+- [Квартиры Sobha Seahaven](https://flatmarket.ru/catalog/new/kvartiry-v-sobha-seahaven/) — от 3 100 000 AED
+- [Квартиры Sobha Marina SeaHaven](https://flatmarket.ru/catalog/new/kvartiry-v-sobha-marina/) — от 3 180 000 AED
+- [Квартиры Bayview by Address Resort at Emaar Beachfront](https://flatmarket.ru/catalog/complexes-under-construction/kvartiry-v-bayview-by-address-resort-emaar-beachfront/) — от 3 300 000 AED
+- [Квартиры Grand Blew Elie Saab at Emaar Beachfront](https://flatmarket.ru/catalog/apartments/kvartiry-grand-blew-elie-saab/) — от 3 448 888 AED
+- [Квартиры Sunrise Bay by Emaar](https://flatmarket.ru/catalog/completed-complexes/kvartiry-sunrise-bay/) — от 3 584 888 AED
+- [Квартиры W The Residences](https://flatmarket.ru/catalog/new/kvartiry-w-the-residences/) — от 3 911 000 AED
+- [Квартиры Damac Bay](https://flatmarket.ru/catalog/new/kvartiry-damac-bay/) — от 3 939 000 AED
+- [Квартиры Grand Bleu Tower](https://flatmarket.ru/catalog/completed-complexes/kvartiry-grand-bleu-tower/) — от 4 000 000 AED
+- [Квартиры W Residences at Dubai Harbour](https://flatmarket.ru/catalog/new/kvartiry-w-residences-at-dubai-harbour/) — от 4 136 000 AED
+- [Квартиры Dubai Harbour Residences at Dubai Harbour](https://flatmarket.ru/catalog/new/kvartiry-dubai-harbour-residences-at-dubai-harbour/) — от 4 150 000 AED
+- [Квартиры Marina Vista Emaar Beachfront](https://flatmarket.ru/catalog/apartments/kvartiry-marina-vista/) — от 4 997 888 AED
+- [Квартиры Seapoint](https://flatmarket.ru/catalog/new/kvartiry-seapoint/) — от 5 041 888 AED
+- [Квартиры The Residences at the Dubai Beach EDITION](https://flatmarket.ru/catalog/new/kvartiry-the-dubai-beach-edition-hotel-and-residences-at-dubai-harbour/) — от 8 140 000 AED
+- [Квартиры The Residences at The Dubai Beach EDITION](https://flatmarket.ru/catalog/new/kvartiry-the-residences-at-the-dubai-beach-edition/) — от 8 692 155 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Dubai Harbour, Marsa Dubai.
 
 [← Все районы](../README.md#районы)

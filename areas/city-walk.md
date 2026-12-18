@@ -37,6 +37,21 @@
 | 2 спальни | 281 | 160 000 | 220 000 | 280 000 |
 | 3 спальни | 126 | 242 275 | 325 000 | 428 010 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Central Park Castleton Apartments](https://flatmarket.ru/catalog/new/kvartiry-v-central-park-apartments-/) — от 1 460 000 AED
+- [Квартиры Central Park Celadon at City Walk](https://flatmarket.ru/catalog/new/kvartiry-central-park-at-city-walk/) — от 1 570 708 AED
+- [Квартиры Central Park Erin City Walk](https://flatmarket.ru/catalog/new/kvartiry-v-central-park-erin-city-walk/) — от 1 590 000 AED
+- [Квартиры City Walk Northline by Meraas](https://flatmarket.ru/catalog/new/kvartiry-city-walk-northline-by-meraas/) — от 1 800 000 AED
+- [Квартиры Central Park Thyme City Walk](https://flatmarket.ru/catalog/new/kvartiry-v-central-park-thyme-city-walk/) — от 1 890 000 AED
+- [Квартиры Verve](https://flatmarket.ru/catalog/new/kvartiry-verve/) — от 2 120 000 AED
+- [Квартиры City Walk Crestlane](https://flatmarket.ru/catalog/new/kvartiry-city-walk-crestlane/) — от 2 658 000 AED
+- [Квартиры Central Park Plaza at City Walk](https://flatmarket.ru/catalog/new/kvartiry-central-park-plaza-at-city-walk/) — от 2 720 000 AED
+- [Квартиры City Walk Crestlane 4](https://flatmarket.ru/catalog/new/kvartiry-city-walk-crestlane-4/) — от 2 800 000 AED
+- [Квартиры City Walk Crestlane 5](https://flatmarket.ru/catalog/new/kvartiry-city-walk-crestlane-5/) — от 2 800 000 AED
+- [Таунхаусы Central Park Plaza at City Walk](https://flatmarket.ru/catalog/new/taunkhausy-central-park-plaza-at-city-walk/) — от 19 500 000 AED
+- [Квартиры Celadon Phase 2](https://flatmarket.ru/catalog/completed-complexes/kvartiry-celadon-phase-2/)
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–14.12.2026. Зоны DLD в расчёте: Al Wasl, City Walk.
 
 [← Все районы](../README.md#районы)

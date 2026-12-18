@@ -36,6 +36,15 @@
 | 3 спальни | 782 | 150 000 | 180 000 | 215 000 |
 | 4+ спален | 443 | 190 000 | 230 000 | 280 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Таунхаусы Arabella Townhouses](https://flatmarket.ru/catalog/townhouses/taunkhausy-arabella-townhouses/) — от 1 400 000 AED
+- [Квартиры Mudon Views](https://flatmarket.ru/catalog/completed-complexes/apartamenty-mudon-views-/) — от 1 400 800 AED
+- [Таунхаусы Arabella 3](https://flatmarket.ru/catalog/townhouses/taunkhausy-arabella-3/) — от 1 600 000 AED
+- [Таунхаусы Mudon Views](https://flatmarket.ru/catalog/townhouses/mudon-views-townhouses/) — от 2 331 268 AED
+- [Таунхаусы Mudon Al Ranim 7](https://flatmarket.ru/catalog/new/taunkhausy-mudon-al-ranim-7/) — от 2 490 000 AED
+- [Таунхаусы Al Salam](https://flatmarket.ru/catalog/townhouses/taunkhausy-al-salam/) — от 2 600 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Hebiah Sixth, Mudon.
 
 [← Все районы](../README.md#районы)

@@ -40,6 +40,23 @@
 | 3 спальни | 72 | 91 000 | 150 000 | 170 000 |
 | 4+ спален | 434 | 155 000 | 180 000 | 480 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Samaya Hotel Apartment](https://flatmarket.ru/catalog/completed-complexes/kvartiry-samaya-hotel-apartment/) — от 574 000 AED
+- [Квартиры SAMANA Barari Lagoons](https://flatmarket.ru/catalog/completed-complexes/kvartiry-samana-barari-lagoons/) — от 688 000 AED
+- [Квартиры Binghatti Titania](https://flatmarket.ru/catalog/new/kvartiry-binghatti-titania/) — от 695 999 AED
+- [Квартиры Bararigate by ADE](https://flatmarket.ru/catalog/new/kvartiry-bararigate-by-ade/) — от 703 000 AED
+- [Квартиры Vincitore Wellness Estate](https://flatmarket.ru/catalog/new/kvartiry-vincitore-wellness-estate/) — от 874 000 AED
+- [Квартиры Samana Barari Heights](https://flatmarket.ru/catalog/new/kvartiry-samana-barari-heights/) — от 877 690 AED
+- [Квартиры Lazord  Phases 1 and 2](https://flatmarket.ru/catalog/new/kvartiry-lazord-phases-1-and-2/) — от 999 147 AED
+- [Квартиры Jade Tower](https://flatmarket.ru/catalog/new/kvartiry-jade-tower/) — от 1 074 462 AED
+- [Квартиры Rabdan Gates](https://flatmarket.ru/catalog/new/kvartiry-rabdan-gates/) — от 1 086 919 AED
+- [Квартиры Samana Barari Views 2](https://flatmarket.ru/catalog/new/kvartiry-samana-barari-views-2/) — от 1 111 698 AED
+- [Квартиры Estrella](https://flatmarket.ru/catalog/completed-complexes/kvartiry-estrella/) — от 1 135 134 AED
+- [Квартиры The Haven 3](https://flatmarket.ru/catalog/new/kvartiry-the-haven-3/) — от 2 152 588 AED
+- [Квартиры Forest City](https://flatmarket.ru/catalog/new/kvartiry-forest-city/) — от 5 133 888 AED
+- [Коммерческая Samana Business Park 2](https://flatmarket.ru/catalog/new/kommercheskaya-samana-business-park-2/) — от 10 600 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Majan, Wadi Al Safa 3.
 
 [← Все районы](../README.md#районы)

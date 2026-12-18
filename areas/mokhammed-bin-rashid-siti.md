@@ -21,6 +21,20 @@
 | Q3 | 10 | 2 | 1 406 | 1 558 |
 | Q4 | 20 | 12 | 1 396 | 1 696 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Woodland Terraces](https://flatmarket.ru/catalog/new/kvartiry-woodland-terraces/) — от 1 346 838 AED
+- [Таунхаусы Senses - Jade at The Fields](https://flatmarket.ru/catalog/townhouses-in-dubai/taunkhausy-jade-the-fields/) — от 3 397 777 AED
+- [Таунхаусы Elie Saab A Vie at The Fields](https://flatmarket.ru/catalog/new/taunkhausy-elie-saab-a-vie-at-the-fields/) — от 3 600 000 AED
+- [Виллы и таунхаусы District 11 Opal Gardens](https://flatmarket.ru/catalog/new/villy-i-taunkhausy-district-11-opal-gardens/) — от 4 200 000 AED
+- [Виллы Knightsbridge waterfront wellness at D11](https://flatmarket.ru/catalog/villas-in-dubai/villy-knightsbridge-waterfront-wellness-at-d11/) — от 7 900 000 AED
+- [Виллы Selora Residences](https://flatmarket.ru/catalog/new/villy-selora-residences/) — от 9 600 000 AED
+- [Виллы Lakeshore at The Sanctuary by Ellington](https://flatmarket.ru/catalog/villas-in-dubai/villy-lakeshore-at-the-sanctuary-by-ellington/) — от 12 900 000 AED
+- [Виллы The Woodland Residences by Amis](https://flatmarket.ru/catalog/villas-in-dubai/villy-the-woodland-residences-by-amis/) — от 13 500 000 AED
+- [Таунхаусы Opal Gardens](https://flatmarket.ru/catalog/new/taunkhausy-opal-gardens/) — от 16 000 000 AED
+- [Виллы The Sanctuary by Ellington | The Waterside](https://flatmarket.ru/catalog/villas-in-dubai/villy-the-sanctuary-by-ellington-the-waterside/) — от 17 000 000 AED
+- [Виллы Fleurs de Jardin](https://flatmarket.ru/catalog/new/villy-fleurs-de-jardin/) — от 27 000 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Wadi Al Safa 3.
 
 [← Все районы](../README.md#районы)

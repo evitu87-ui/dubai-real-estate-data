@@ -433,6 +433,46 @@
      }
     ]
    }
+  },
+  {
+   "name": "complexes",
+   "path": "data/uae/complexes.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Жилые комплексы ОАЭ в каталоге Flatmarket: эмират, район, ближайшая станция метро и расстояние, цена от",
+   "schema": {
+    "fields": [
+     {
+      "name": "name",
+      "description": "Название района или застройщика"
+     },
+     {
+      "name": "emirate",
+      "description": ""
+     },
+     {
+      "name": "district",
+      "description": ""
+     },
+     {
+      "name": "nearest_metro",
+      "description": ""
+     },
+     {
+      "name": "metro_km",
+      "description": ""
+     },
+     {
+      "name": "price_from_aed",
+      "description": ""
+     },
+     {
+      "name": "flatmarket_url",
+      "description": "Страница на flatmarket.ru"
+     }
+    ]
+   }
   }
  ]
 }

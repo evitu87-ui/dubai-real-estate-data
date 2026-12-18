@@ -40,6 +40,13 @@
 | 3 спальни | 1 573 | 116 207 | 150 000 | 175 000 |
 | 4+ спален | 1 283 | 170 000 | 250 000 | 380 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры The Archive by Imtiaz](https://flatmarket.ru/catalog/new/kvartiry-the-archive-by-imtiaz/) — от 666 000 AED
+- [Квартиры Cove Edition 6](https://flatmarket.ru/catalog/new/kvartiry-cove-edition-6/) — от 696 000 AED
+- [Квартиры Cove Edition 3 by Imtiaz](https://flatmarket.ru/catalog/new/kvartiry-cove-edition-3-by-imtiaz/) — от 700 000 AED
+- [Квартиры Cove Edition 5](https://flatmarket.ru/catalog/new/kvartiry-cove-edition-5/) — от 700 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Dubai Land Residence Complex, Wadi Al Safa 5.
 
 [← Все районы](../README.md#районы)

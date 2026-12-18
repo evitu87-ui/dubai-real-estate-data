@@ -19,6 +19,10 @@
 | Q3 | 33 | 4 | 1 679 | 1 597 |
 | Q4 | 33 | 1 | 1 320 | 1 712 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Виллы Address Villas Tierra & Palace Villas Ostra](https://flatmarket.ru/catalog/new/villy-address-villas-tierra-palace-villas-ostra/) — от 17 600 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Me'aisem Second.
 
 [← Все районы](../README.md#районы)

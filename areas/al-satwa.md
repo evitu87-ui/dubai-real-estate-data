@@ -36,6 +36,17 @@
 | 1 спальня | 1 634 | 58 238 | 71 899 | 87 000 |
 | 2 спальни | 1 525 | 73 952 | 92 000 | 120 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Vibe](https://flatmarket.ru/catalog/new/kvartiry-vibe/) — от 959 709 AED
+- [Квартиры Rabdan Gardens](https://flatmarket.ru/catalog/new/kvartiry-rabdan-gardens/) — от 1 165 000 AED
+- [Квартиры Linea by Holm](https://flatmarket.ru/catalog/new/kvartiry-linea-by-holm/) — от 1 292 444 AED
+- [Квартиры Coral By Vision](https://flatmarket.ru/catalog/completed-complexes/kvartiry-coral-by-vision/) — от 1 450 904 AED
+- [Квартиры Chelsea Gardens](https://flatmarket.ru/catalog/new/kvartiry-chelsea-gardens/) — от 1 645 888 AED
+- [Квартиры Evergr1n House](https://flatmarket.ru/catalog/completed-complexes/kvartiry-evergr1n-house/) — от 2 437 688 AED
+- [Квартиры Sol Luxe](https://flatmarket.ru/catalog/new/kvartiry-sol-luxe/) — от 2 884 000 AED
+- [Квартиры Burj Azizi](https://flatmarket.ru/catalog/new/kvartiry-burj-azizi/) — от 5 030 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Satwa.
 
 [← Все районы](../README.md#районы)

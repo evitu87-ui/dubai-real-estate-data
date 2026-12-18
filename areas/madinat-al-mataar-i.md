@@ -40,6 +40,14 @@
 | 3 спальни | 1 639 | 90 000 | 110 000 | 150 000 |
 | 4+ спален | 690 | 128 000 | 160 000 | 215 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Golden Woods Albab Views](https://flatmarket.ru/catalog/new/kvartiry-golden-woods-albab-views/) — от 1 026 600 AED
+- [Квартиры The Collective](https://flatmarket.ru/catalog/new/kvartiry-the-collective/) — от 1 050 000 AED
+- [Квартиры Avenew 888 - Loom](https://flatmarket.ru/catalog/new/kvartiry-avenew-888-loom/) — от 1 092 000 AED
+- [Квартиры Armas By Zenith](https://flatmarket.ru/catalog/new/kvartiry-armas-by-zenith/) — от 1 107 616 AED
+- [Квартиры Avion Residence](https://flatmarket.ru/catalog/new/kvartiry-avion-residence/) — от 1 325 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Madinat Al Mataar.
 
 [← Все районы](../README.md#районы)

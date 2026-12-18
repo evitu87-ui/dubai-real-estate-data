@@ -39,6 +39,10 @@
 | 3 спальни | 40 | 109 000 | 150 000 | 170 000 |
 | 4+ спален | 91 | 176 000 | 220 000 | 290 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Paradise View II](https://flatmarket.ru/catalog/completed-complexes/kvartiry-paradise-view-ii/) — от 916 572 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Living Legends, Wadi Al Safa 3.
 
 [← Все районы](../README.md#районы)

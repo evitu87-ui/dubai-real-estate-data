@@ -39,6 +39,21 @@
 | 3 спальни | 72 | 166 500 | 225 367 | 300 000 |
 | 4+ спален | 30 | 248 000 | 335 500 | 405 500 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Aston Towers](https://flatmarket.ru/catalog/completed-complexes/kvartiry-aston-towers/) — от 390 000 AED
+- [Квартиры Bella Rose](https://flatmarket.ru/catalog/completed-complexes/kvartiry-bella-rose/) — от 526 000 AED
+- [Квартиры Mont Rose](https://flatmarket.ru/catalog/completed-complexes/kvartiry-mont-rose/) — от 600 000 AED
+- [Квартиры Binghatti Hillside at Dubai Science Park](https://flatmarket.ru/catalog/apartments/kvartiry-binghatti-hillside-at-dubai-science-park/) — от 775 999 AED
+- [Апартаменты в отеле Cayan Cantara](https://flatmarket.ru/catalog/apartamenty-v-otele/kvartiry-cayan-cantara/) — от 830 000 AED
+- [Квартиры Binghatti Hillviews](https://flatmarket.ru/catalog/new/kvartiry-binghatti-hillviews/) — от 853 000 AED
+- [Квартиры 11 Hills Park](https://flatmarket.ru/catalog/new/kvartiry-11-hills-park/) — от 860 311 AED
+- [Квартиры Vincitore Aqua Flora](https://flatmarket.ru/catalog/new/kvartiry-vincitore-aqua-flora/) — от 1 085 000 AED
+- [Квартиры Vincitore Aqua Dimore](https://flatmarket.ru/catalog/new/kvartiry-vincitore-aqua-dimore/) — от 1 152 000 AED
+- [Квартиры Sky Hills Astra](https://flatmarket.ru/catalog/new/kvartiry-sky-hills-astra/) — от 1 696 800 AED
+- [Виллы Villa Lantana](https://flatmarket.ru/catalog/villas/villy-villa-lantana/) — от 2 300 000 AED
+- [Квартиры Opalz](https://flatmarket.ru/catalog/completed-complexes/kvartiry-opalz/) — от 2 623 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Barshaa South Second, Dubai Science Park.
 
 [← Все районы](../README.md#районы)

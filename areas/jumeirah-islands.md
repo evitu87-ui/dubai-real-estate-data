@@ -33,6 +33,14 @@
 |---|---|---|---|---|
 | 4+ спален | 22 | 237 840 | 282 500 | 334 500 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Serenia District West Residence](https://flatmarket.ru/catalog/new/kvartiry-serenia-district-west-residence/) — от 1 888 000 AED
+- [Квартиры Eltiera Heights at Jumeirah Islands](https://flatmarket.ru/catalog/new/kvartiry-eltiera-heights-at-jumeirah-islands/) — от 2 000 000 AED
+- [Квартиры Serenia District East Residences](https://flatmarket.ru/catalog/new/kvartiry-serenia-district-east-residences/) — от 3 497 000 AED
+- [Таунхаусы Jumeirah Islands Townhouses](https://flatmarket.ru/catalog/townhouses/taunkhausy-jumeirah-islands-townhouses/) — от 4 500 000 AED
+- [Виллы Miami House Collection](https://flatmarket.ru/catalog/villas/villy-miami-house-collection/) — от 27 000 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Thanyah Fifth, Jumeirah Islands.
 
 [← Все районы](../README.md#районы)

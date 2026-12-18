@@ -40,6 +40,22 @@
 | 3 спальни | 241 | 165 000 | 180 000 | 230 000 |
 | 4+ спален | 118 | 218 500 | 267 126 | 800 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Sobha Creek Vistas ](https://flatmarket.ru/catalog/apartments/kvartiry-v-sobha-creek-vistas-/) — от 829 000 AED
+- [Квартиры The Terraces at Meydan](https://flatmarket.ru/catalog/completed-complexes/kvartiry-the-terraces-at-meydan/) — от 830 000 AED
+- [Квартиры The Crest Tower B](https://flatmarket.ru/catalog/completed-complexes/kvartiry-the-crest-tower-b/) — от 882 000 AED
+- [Квартиры Wilton Park Residence](https://flatmarket.ru/catalog/completed-complexes/kvartiry-wilton-park-residences/) — от 934 828 AED
+- [Квартиры The Crest Tower C](https://flatmarket.ru/catalog/completed-complexes/kvartiry-the-crest-tower-c/) — от 983 000 AED
+- [Квартиры Sobha Waves](https://flatmarket.ru/catalog/apartments/kvartiry-v-waves/) — от 1 005 000 AED
+- [Квартиры Sobha Waves Grande ](https://flatmarket.ru/catalog/apartments/kvartiry-v-waves-grande-/) — от 1 125 000 AED
+- [Квартиры Kw Kensington Waters](https://flatmarket.ru/catalog/new/kvartiry-v-kw-kensington-waters-/) — от 1 275 828 AED
+- [Квартиры Sobha Crest ](https://flatmarket.ru/catalog/new/kvartiry-v-sobha-crest/) — от 1 360 000 AED
+- [Квартиры Sobha the Crest](https://flatmarket.ru/catalog/new/kvartiry-v-the-crest-/) — от 1 360 023 AED
+- [Квартиры The Highbury](https://flatmarket.ru/catalog/new/kvartiry-the-highbury/) — от 1 475 828 AED
+- [Квартиры Waves Opulence](https://flatmarket.ru/catalog/new/kvartiry-v-waves-opulence/) — от 1 525 000 AED
+- [Виллы Sobha Hartland](https://flatmarket.ru/catalog/new/villy-sobha-hartland/) — от 10 333 609 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Merkadh, Sobha Heartland.
 
 [← Все районы](../README.md#районы)

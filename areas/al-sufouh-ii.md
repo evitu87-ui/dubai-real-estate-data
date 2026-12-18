@@ -39,6 +39,14 @@
 | 3 спальни | 149 | 141 202 | 192 500 | 284 000 |
 | 4+ спален | 87 | 209 160 | 228 218 | 750 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Офисы Shahrukhz by Danube at Al Sufouh](https://flatmarket.ru/catalog/new/ofisy-shahrukhz-by-danube-at-al-sufouh/) — от 2 000 000 AED
+- [Квартиры Fairmont Residences Dubai Skyline](https://flatmarket.ru/catalog/new/kvartiry-v-fairmont-residences-dubai-skyline/) — от 6 950 000 AED
+- [Квартиры Burj Jumeirah](https://flatmarket.ru/catalog/completed-complexes/kvartiry-burj-jumeirah/)
+- [Квартиры Sidra Tower](https://flatmarket.ru/catalog/completed-complexes/kvartiry-sidra-tower/)
+- [Коммерческая Al Salam Tecom Tower](https://flatmarket.ru/catalog/commercial-property/kommercheskaya-al-salam-tecom-tower/)
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Safouh First, Al Safouh Second, Sufouh Gardens.
 
 [← Все районы](../README.md#районы)

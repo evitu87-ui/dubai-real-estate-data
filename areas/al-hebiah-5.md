@@ -37,6 +37,25 @@
 | 3 спальни | 149 | 125 000 | 135 000 | 150 000 |
 | 4+ спален | 959 | 135 000 | 150 000 | 200 832 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Valencia](https://flatmarket.ru/catalog/new/kvartiry-valencia/) — от 693 000 AED
+- [Квартиры Damac Lagoon Views](https://flatmarket.ru/catalog/new/kvartiry-damac-lagoon-views/) — от 979 000 AED
+- [Квартиры Damac Lagoons Views Phase 3](https://flatmarket.ru/catalog/new/kvartiry-damac-lagoons-views-phase-3/) — от 1 289 000 AED
+- [Таунхаусы Damac Costa Brava Lagoons](https://flatmarket.ru/catalog/new/taunkhausy-costa-brava-lagoons/) — от 1 450 000 AED
+- [Виллы Damac Lagoons](https://flatmarket.ru/catalog/new/villy-damac-lagoon/) — от 1 750 000 AED
+- [Таунхаусы Monte Carlo Damac Lagoons](https://flatmarket.ru/catalog/townhouses-in-dubai/taunkhausy-monte-carlo-lagoons/) — от 1 900 000 AED
+- [Таунхаусы Marbella Damac Lagoons](https://flatmarket.ru/catalog/new/taunkhausy-v-marbella-lagoons/) — от 1 905 000 AED
+- [Таунхаусы Portofino Damac Lagoons](https://flatmarket.ru/catalog/townhouses-in-dubai/taunkhausy-v-portofino-lagoons/) — от 1 975 000 AED
+- [Таунхаусы Ibiza Damac Lagoons](https://flatmarket.ru/catalog/townhouses-in-dubai/taunkhausy-v-ibiza-lagoons/) — от 2 100 000 AED
+- [Квартиры Damac Lagoons Views Phase 2](https://flatmarket.ru/catalog/new/kvartiry-damac-lagoons-views-phase-2/) — от 2 434 000 AED
+- [Таунхаусы Mykonos Damac Lagoons](https://flatmarket.ru/catalog/new/taunkhausy-v-mykonos-damac-lagoons/) — от 2 470 000 AED
+- [Таунхаусы Santorini Damac Lagoons](https://flatmarket.ru/catalog/new/taunkhausy-v-santorini/) — от 2 809 000 AED
+- [Таунхаусы Morocco Damac Lagoons](https://flatmarket.ru/catalog/new/taunkhausy-v-morocco-damac-lagoons/) — от 2 850 000 AED
+- [Таунхаусы IBIZA at DAMAC Lagoons](https://flatmarket.ru/catalog/new/taunkhausy-ibiza-at-damac-lagoons/) — от 2 893 000 AED
+- [Виллы Venice at Damac Lagoons](https://flatmarket.ru/catalog/new/villy-venice-lagoons/) — от 5 500 000 AED
+- [Коммерческая Piazza Roma by DAMAC](https://flatmarket.ru/catalog/new/kommercheskaya-piazza-roma-by-damac/) — от 7 400 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Hebiah Fifth.
 
 [← Все районы](../README.md#районы)

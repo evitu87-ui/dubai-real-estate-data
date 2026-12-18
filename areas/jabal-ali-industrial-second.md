@@ -36,6 +36,14 @@
 | 2 спальни | 89 | 64 000 | 83 000 | 100 000 |
 | 3 спальни | 24 | 77 452 | 90 000 | 103 500 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры MetroPoint](https://flatmarket.ru/catalog/new/kvartiry-metropoint/) — от 527 250 AED
+- [Квартиры Azizi Rose](https://flatmarket.ru/catalog/new/kvartiry-azizi-rose/) — от 666 000 AED
+- [Квартиры Equiti Gate](https://flatmarket.ru/catalog/completed-complexes/kvartiry-equiti-gate/) — от 731 204 AED
+- [Квартиры Azizi Gabriel](https://flatmarket.ru/catalog/new/kvartiry-azizi-gabriel/) — от 1 588 000 AED
+- [Квартиры SUBERBIA](https://flatmarket.ru/catalog/completed-complexes/kvartiry-suberbia/) — от 1 747 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Jabal Ali Industrial Second.
 
 [← Все районы](../README.md#районы)

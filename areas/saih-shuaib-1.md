@@ -36,6 +36,10 @@
 | 2 спальни | 25 | 42 945 | 60 000 | 75 083 |
 | 4+ спален | 58 | 115 741 | 150 000 | 255 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры AB Hills](https://flatmarket.ru/catalog/new/kvartiry-ab-hills/) — от 619 500 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Saih Shuaib 1.
 
 [← Все районы](../README.md#районы)

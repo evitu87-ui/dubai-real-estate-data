@@ -39,6 +39,48 @@
 | 3 спальни | 95 | 87 060 | 162 000 | 220 000 |
 | 4+ спален | 28 | 199 520 | 240 000 | 343 972 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Pacific Edmonton Elm](https://flatmarket.ru/catalog/completed-complexes/kvartiry-pacific-edmonton-elm/) — от 275 000 AED
+- [Квартиры Plazzo Residence](https://flatmarket.ru/catalog/completed-complexes/kvartiry-plazzo-residence/) — от 300 000 AED
+- [Квартиры Manara Tower](https://flatmarket.ru/catalog/completed-complexes/kvartiry-manara-tower/) — от 315 000 AED
+- [Квартиры Park One](https://flatmarket.ru/catalog/completed-complexes/kvartiry-park-one/) — от 420 000 AED
+- [Квартиры Oasis Residence 2](https://flatmarket.ru/catalog/completed-complexes/kvartiry-oasis-residence-2/) — от 475 000 AED
+- [Квартиры The Community JVT](https://flatmarket.ru/catalog/completed-complexes/kvartiry-the-community-jvt/) — от 600 888 AED
+- [Квартиры Belmont Residence by Elington](https://flatmarket.ru/catalog/new/kvartiry-belmont-residence-by-elington/) — от 615 828 AED
+- [Квартиры The Imperial Residence](https://flatmarket.ru/catalog/completed-complexes/kvartiry-the-imperial-residence/) — от 640 000 AED
+- [Квартиры Park Inn](https://flatmarket.ru/catalog/completed-complexes/kvartiry-park-inn/) — от 698 000 AED
+- [Квартиры The Community Sports Arena](https://flatmarket.ru/catalog/new/kvartiry-the-community-sports-arena/) — от 740 888 AED
+- [Квартиры Binghatti Luxuria](https://flatmarket.ru/catalog/new/kvartiry-binghatti-luxuria/) — от 765 999 AED
+- [Квартиры Guzel Towers](https://flatmarket.ru/catalog/new/kvartiry-guzel-towers/) — от 771 768 AED
+- [Квартиры Voxa Pantheon](https://flatmarket.ru/catalog/new/kvartiry-voxa-pantheon/) — от 799 900 AED
+- [Квартиры Sol Levante](https://flatmarket.ru/catalog/new/kvartiry-sol-levante/) — от 822 000 AED
+- [Квартиры Fashionz by Danube](https://flatmarket.ru/catalog/new/kvartiry-fashionz-by-danube/) — от 850 000 AED
+- [Квартиры S1LVA Park](https://flatmarket.ru/catalog/new/kvartiry-s1lva-park/) — от 860 019 AED
+- [Квартиры Essenl1fe](https://flatmarket.ru/catalog/new/kvartiry-essenl1fe/) — от 869 748 AED
+- [Квартиры Elbrus](https://flatmarket.ru/catalog/completed-complexes/kvartiry-elbrus/) — от 887 679 AED
+- [Квартиры V1V1D Tower](https://flatmarket.ru/catalog/new/kvartiry-v1v1d-tower/) — от 908 148 AED
+- [Квартиры Seslia Tower](https://flatmarket.ru/catalog/completed-complexes/kvartiry-seslia-tower/) — от 943 065 AED
+- [Квартиры ELAR1S Axis](https://flatmarket.ru/catalog/new/kvartiry-elar1s-axis/) — от 990 660 AED
+- [Квартиры Santorini Residences](https://flatmarket.ru/catalog/new/kvartiry-santorini-residences/) — от 1 063 000 AED
+- [Квартиры Miami 2 by Samana](https://flatmarket.ru/catalog/new/kvartiry-miami-2-by-samana/) — от 1 066 000 AED
+- [Квартиры Enaya Residences](https://flatmarket.ru/catalog/new/kvartiry-enaya-residences/) — от 1 095 000 AED
+- [Квартиры Interstellar Tower](https://flatmarket.ru/catalog/new/kvartiry-interstellar-tower/) — от 1 117 000 AED
+- [Квартиры Lum1nar](https://flatmarket.ru/catalog/new/kvartiry-lum1nar/) — от 1 118 331 AED
+- [Квартиры Zazen One](https://flatmarket.ru/catalog/completed-complexes/kvartiry-zazen-one/) — от 1 125 000 AED
+- [Квартиры Altai](https://flatmarket.ru/catalog/completed-complexes/kvartiry-altai/) — от 1 142 378 AED
+- [Квартиры Treppan Tower](https://flatmarket.ru/catalog/new/kvartiry-treppan-tower/) — от 1 145 000 AED
+- [Квартиры ELAR1S Sky](https://flatmarket.ru/catalog/new/kvartiry-elar1s-sky/) — от 1 201 227 AED
+- [Квартиры Red Square](https://flatmarket.ru/catalog/new/kvartiry-red-square/) — от 1 240 453 AED
+- [Квартиры Sonate Residences](https://flatmarket.ru/catalog/new/kvartiry-sonate-residences/) — от 1 273 475 AED
+- [Квартиры Binghatti Flare](https://flatmarket.ru/catalog/new/kvartiry-binghatti-flare/) — от 1 321 639 AED
+- [Квартиры FH Residency](https://flatmarket.ru/catalog/completed-complexes/kvartiry-fh-residency/) — от 1 372 071 AED
+- [Квартиры Lilium Tower](https://flatmarket.ru/catalog/completed-complexes/kvartiry-lilium-tower/) — от 1 376 082 AED
+- [Квартиры Fashionz](https://flatmarket.ru/catalog/new/kvartiry-fashionz/) — от 1 436 000 AED
+- [Квартиры W1NNER](https://flatmarket.ru/catalog/completed-complexes/kvartiry-w1nner/) — от 1 456 697 AED
+- [Квартиры Volga Tower](https://flatmarket.ru/catalog/new/kvartiry-volga-tower/) — от 1 883 374 AED
+- [Квартиры Noor Apartment 1](https://flatmarket.ru/catalog/completed-complexes/kvartiry-noor-apartment-1/)
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Barsha South Fifth, Jumeirah Village Triangle.
 
 [← Все районы](../README.md#районы)

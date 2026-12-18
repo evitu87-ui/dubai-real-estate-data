@@ -40,6 +40,14 @@
 | 3 спальни | 1 925 | 80 003 | 152 145 | 220 000 |
 | 4+ спален | 1 072 | 175 047 | 265 000 | 400 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Al Wasl Gate](https://flatmarket.ru/catalog/new/kvartiry-al-wasl-gate/) — от 709 900 AED
+- [Квартиры The Collection at Taiyo](https://flatmarket.ru/catalog/new/kvartiry-the-collection-at-taiyo/) — от 1 054 621 AED
+- [Квартиры Boulevard Park 2](https://flatmarket.ru/catalog/new/kvartiry-boulevard-park-2/) — от 1 555 000 AED
+- [Квартиры Casa Altia](https://flatmarket.ru/catalog/new/kvartiry-casa-altia/) — от 1 796 800 AED
+- [Квартиры Sunbliss Residences](https://flatmarket.ru/catalog/new/kvartiry-sunbliss-residences/) — от 1 945 500 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Jabal Ali First.
 
 [← Все районы](../README.md#районы)

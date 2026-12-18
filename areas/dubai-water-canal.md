@@ -35,6 +35,13 @@
 | 1 спальня | 35 | 130 000 | 145 000 | 198 000 |
 | 2 спальни | 217 | 176 798 | 210 000 | 267 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Amali Residences](https://flatmarket.ru/catalog/new/kvartiry-amali-residences/) — от 15 300 000 AED
+- [Квартиры Casa AHS](https://flatmarket.ru/catalog/new/kvartiry-casa-ahs/) — от 26 000 000 AED
+- [Квартиры Wedyan The Canal](https://flatmarket.ru/catalog/new/kvartiry-wedyan-the-canal/) — от 26 000 000 AED
+- [Квартиры The Rings](https://flatmarket.ru/catalog/completed-complexes/kvartiry-the-rings/) — от 59 000 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–14.12.2026. Зоны DLD в расчёте: Al Wasl, Dubai Water Canal.
 
 [← Все районы](../README.md#районы)

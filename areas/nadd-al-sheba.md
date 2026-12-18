@@ -41,6 +41,30 @@
 | 3 спальни | 361 | 110 250 | 155 400 | 330 000 |
 | 4+ спален | 253 | 253 200 | 400 000 | 712 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Prime Views](https://flatmarket.ru/catalog/completed-complexes/kvartiry-prime-views/) — от 1 100 405 AED
+- [Квартиры Azizi Riviera 65](https://flatmarket.ru/catalog/completed-complexes/kvartiry-azizi-riviera-65/) — от 1 172 000 AED
+- [Квартиры Ethan](https://flatmarket.ru/catalog/new/kvartiry-ethan/) — от 1 324 230 AED
+- [Квартиры Mercedes-Benz Places at Nad Al Sheba](https://flatmarket.ru/catalog/new/kvartiry-mercedes-benz-places-at-nad-al-sheba/) — от 1 360 000 AED
+- [Квартиры Riviera 58](https://flatmarket.ru/catalog/new/kvartiry-riviera-58/) — от 1 362 000 AED
+- [Квартиры Rove Home Meydan Horizon](https://flatmarket.ru/catalog/new/kvartiry-rove-home-meydan-horizon/) — от 1 473 000 AED
+- [Квартиры Claydon House at meydan horizon](https://flatmarket.ru/catalog/new/kvartiry-claydon-house-at-meydan-horizon/) — от 1 600 000 AED
+- [Квартиры Celia Gardens](https://flatmarket.ru/catalog/new/kvartiry-celia-gardens/) — от 1 720 020 AED
+- [Квартиры Saddlewood Park](https://flatmarket.ru/catalog/new/kvartiry-saddlewood-park/) — от 1 725 000 AED
+- [Квартиры Parkway](https://flatmarket.ru/catalog/new/kvartiry-parkway/) — от 1 760 000 AED
+- [Квартиры La Vue](https://flatmarket.ru/catalog/new/kvartiry-la-vue/) — от 1 796 000 AED
+- [Квартиры Skyvue Altier](https://flatmarket.ru/catalog/new/kvartiry-skyvue-altier/) — от 1 840 301 AED
+- [Квартиры Riviera 60](https://flatmarket.ru/catalog/new/kvartiry-riviera-60/) — от 1 877 000 AED
+- [Квартиры Riviera Azure](https://flatmarket.ru/catalog/completed-complexes/kvartiry-riviera-azure/) — от 1 901 000 AED
+- [Квартиры Tonino lamborghini residences at Nad Al Sheba](https://flatmarket.ru/catalog/new/kvartiry-tonino-lamborghini-residences-at-nad-al-sheba/) — от 2 210 000 AED
+- [Квартиры Riviera Rêve](https://flatmarket.ru/catalog/completed-complexes/kvartiry-riviera-r-ve/) — от 2 620 000 AED
+- [Квартиры Mercedes-Benz Places — Binghatti City](https://flatmarket.ru/catalog/new/kvartiry-mercedes-benz-places-binghatti-city/) — от 3 059 700 AED
+- [Таунхаусы Nad Al Sheba Gardens by Meraas](https://flatmarket.ru/catalog/new/taunkhausy-nad-al-sheba-gardens-by-meraas/) — от 3 200 000 AED
+- [Вилла Nad Al Sheba Gardens by Meraas](https://flatmarket.ru/catalog/new/villa-nad-al-sheba-gardens-by-meraas/) — от 9 490 000 AED
+- [Земельный участок Meydan Avenue C](https://flatmarket.ru/catalog/land-plots/zemelnyy-uchastok-meydan-avenue-c/) — от 25 199 800 AED
+- [Виллы Mews Mansions](https://flatmarket.ru/catalog/villas/villy-mews-mansions/) — от 71 000 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Nad Al Sheba Gardens, Nad Al Shiba First.
 
 [← Все районы](../README.md#районы)

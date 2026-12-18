@@ -36,6 +36,11 @@
 | 2 спальни | 1 442 | 52 534 | 74 592 | 103 888 |
 | 3 спальни | 327 | 74 250 | 97 338 | 138 800 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Remraam Apartments](https://flatmarket.ru/catalog/apartments/kvartiry-remraam-apartments/) — от 677 160 AED
+- [Квартиры Remraam](https://flatmarket.ru/catalog/completed-complexes/kvartiry-remraam/) — от 913 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–15.12.2026. Зоны DLD в расчёте: Al Hebiah Fifth, Remraam.
 
 [← Все районы](../README.md#районы)

@@ -28,6 +28,22 @@
 | Q3 | 182 | 334 | 1 275 | 692 |
 | Q4 | 100 | 397 | 1 258 | 681 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Stellar Axis](https://flatmarket.ru/catalog/new/kvartiry-stellar-axis/) — от 531 146 AED
+- [Квартиры 27 East End Garden Residences](https://flatmarket.ru/catalog/new/kvartiry-27-east-end-garden-residences/) — от 585 000 AED
+- [Квартиры Sports View 2](https://flatmarket.ru/catalog/new/kvartiry-sports-view-2/) — от 604 566 AED
+- [Квартиры Crystal Tower by VHS](https://flatmarket.ru/catalog/new/kvartiry-crystal-tower-by-vhs/) — от 671 999 AED
+- [Квартиры Dugasta Warsan](https://flatmarket.ru/catalog/completed-complexes/kvartiry-dugasta-warsan/) — от 740 513 AED
+- [Квартиры Moonsa Residences 2](https://flatmarket.ru/catalog/completed-complexes/kvartiry-moonsa-residences-2/) — от 742 747 AED
+- [Квартиры Rise by Blanco Thornton](https://flatmarket.ru/catalog/completed-complexes/kvartiry-rise-by-blanco-thornton/) — от 815 000 AED
+- [Квартиры Coventry Twins](https://flatmarket.ru/catalog/new/kvartiry-coventry-twins/) — от 833 033 AED
+- [Квартиры Chapter 01](https://flatmarket.ru/catalog/new/kvartiry-chapter-01/) — от 855 000 AED
+- [Квартиры 7 Seasons](https://flatmarket.ru/catalog/completed-complexes/kvartiry-7-seasons/) — от 889 538 AED
+- [Квартиры Zyra Hills](https://flatmarket.ru/catalog/new/kvartiry-zyra-hills/) — от 919 550 AED
+- [Квартиры Zyra Vista Residence](https://flatmarket.ru/catalog/new/kvartiry-zyra-vista-residence/) — от 940 777 AED
+- [Квартиры Park Lane](https://flatmarket.ru/catalog/new/kvartiry-park-lane/) — от 4 201 888 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Warsan First, Al Warsan Second.
 
 [← Все районы](../README.md#районы)

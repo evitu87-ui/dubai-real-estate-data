@@ -35,6 +35,15 @@
 | 1 спальня | 89 | 57 800 | 65 000 | 73 400 |
 | 2 спальни | 30 | 69 150 | 93 000 | 100 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Mag 330](https://flatmarket.ru/catalog/new/kvartiry-mag-330/) — от 648 000 AED
+- [Квартиры Azizi Milan](https://flatmarket.ru/catalog/new/kvartiry-azizi-milan/) — от 706 000 AED
+- [Квартиры Laguna Residence](https://flatmarket.ru/catalog/new/kvartiry-laguna-residence/) — от 825 000 AED
+- [Квартиры Arancia Yards](https://flatmarket.ru/catalog/new/kvartiry-arancia-yards/) — от 1 000 000 AED
+- [Квартиры Arancia Yards 2](https://flatmarket.ru/catalog/new/kvartiry-arancia-yards-2/) — от 1 250 000 AED
+- [Квартиры California Residences](https://flatmarket.ru/catalog/new/kvartiry-california-residences/) — от 1 679 561 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–15.12.2026. Зоны DLD в расчёте: City Of Arabia, Wadi Al Safa 4.
 
 [← Все районы](../README.md#районы)

@@ -40,6 +40,24 @@
 | 3 спальни | 2 263 | 125 000 | 150 000 | 175 000 |
 | 4+ спален | 1 671 | 170 000 | 215 000 | 355 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Blue Wave Tower](https://flatmarket.ru/catalog/completed-complexes/kvartiry-blue-wave-tower/) — от 464 225 AED
+- [Квартиры К1 Residence](https://flatmarket.ru/catalog/completed-complexes/kvartiry-k1-residence/) — от 547 400 AED
+- [Квартиры Lateral One](https://flatmarket.ru/catalog/new/kvartiry-lateral-one/) — от 648 578 AED
+- [Квартиры Celesto 3](https://flatmarket.ru/catalog/new/kvartiry-celesto-3/) — от 651 568 AED
+- [Квартиры Celia Homes](https://flatmarket.ru/catalog/new/kvartiry-celia-homes/) — от 669 816 AED
+- [Квартиры V Tower](https://flatmarket.ru/catalog/new/kvartiry-v-tower/) — от 699 985 AED
+- [Квартиры Nuve by Zoya](https://flatmarket.ru/catalog/new/kvartiry-nuve-by-zoya/) — от 728 000 AED
+- [Квартиры Reef 995](https://flatmarket.ru/catalog/new/kvartiry-reef-995/) — от 740 000 AED
+- [Квартиры AUM 99 Residences](https://flatmarket.ru/catalog/new/kvartiry-aum-99-residences/) — от 830 338 AED
+- [Квартиры VERDAN1A 5](https://flatmarket.ru/catalog/new/kvartiry-verdan1a-5/) — от 1 105 441 AED
+- [Танхаусы Lа Rosa Villanova](https://flatmarket.ru/catalog/townhouses/la-rosa-at-villanova/) — от 1 455 000 AED
+- [Квартиры Cybele by Wadan](https://flatmarket.ru/catalog/new/kvartiry-cybele-by-wadan/) — от 1 717 225 AED
+- [Таунхаусы Villanova La Violeta](https://flatmarket.ru/catalog/townhouses/taunkhausy-villanova-la-violeta/) — от 1 760 000 AED
+- [Квартиры VERDAN1A](https://flatmarket.ru/catalog/new/kvartiry-verdan1a/) — от 1 814 047 AED
+- [Танхаусы Haven by Aldar](https://flatmarket.ru/catalog/townhouses/tankhausy-haven-by-aldar/) — от 2 550 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Wadi Al Safa 5.
 
 [← Все районы](../README.md#районы)

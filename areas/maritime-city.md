@@ -37,6 +37,37 @@
 | 1 спальня | 74 | 70 000 | 82 500 | 100 000 |
 | 2 спальни | 60 | 110 000 | 120 000 | 150 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Anwa by Omniyat](https://flatmarket.ru/catalog/completed-complexes/kvartiry-anwa-by-omniyat/) — от 800 000 AED
+- [Квартиры Anwa Residence at Dubai Maritime City](https://flatmarket.ru/catalog/apartments/kvartiry-anwa-residence-at-dubai-maritime-city/) — от 922 878 AED
+- [Квартиры Anwa Aria by Beyond](https://flatmarket.ru/catalog/new/kvartiry-anwa-aria-by-omniyat/) — от 1 000 878 AED
+- [Квартиры Oceanz by Danube at Maritime City](https://flatmarket.ru/catalog/new/kvartiry-oceanz-by-danube-at-dubai-maritime-city/) — от 1 100 000 AED
+- [Квартиры Franck Muller Yachting at Dubai Maritime City](https://flatmarket.ru/catalog/apartments/kvartiry-franck-muller-yachting-at-dubai-maritime-city/) — от 1 121 000 AED
+- [Квартиры Mar Casa at Dubai Maritime City](https://flatmarket.ru/catalog/new/kvartiry-mar-casa-at-dubai-maritime-city/) — от 1 280 000 AED
+- [Квартиры Breez](https://flatmarket.ru/catalog/new/kvartiry-breez/) — от 1 308 000 AED
+- [Квартиры Nautica at Dubai Maritime City](https://flatmarket.ru/catalog/new/kvartiry-nautica-at-dubai-maritime-city/) — от 1 337 000 AED
+- [Квартиры Damac Coral Reef at Dubai Maritime City](https://flatmarket.ru/catalog/new/kvartiry-damac-coral-reef-at-dubai-maritime-city/) — от 1 650 000 AED
+- [Квартиры Saria at Dubai Maritime City](https://flatmarket.ru/catalog/new/kvartiry-saria-at-dubai-maritime-city/) — от 1 700 000 AED
+- [Квартиры Orise By Beyond at Dubai Maritime City](https://flatmarket.ru/catalog/apartments/kvartiry-orise-by-beyond-at-dubai-maritime-city/) — от 1 900 000 AED
+- [Квартиры Oceanz 2](https://flatmarket.ru/catalog/new/kvartiry-oceanz-2/) — от 1 988 000 AED
+- [Квартиры Talea at Maritime City](https://flatmarket.ru/catalog/new/kvartiry-talea-at-maritime-city/) — от 2 200 000 AED
+- [Квартиры LIV Maritime](https://flatmarket.ru/catalog/new/kvartiry-liv-maritime/) — от 2 329 548 AED
+- [Квартиры Il Vento Premium Residences](https://flatmarket.ru/catalog/new/kvartiry-il-vento-premium-residences/) — от 2 370 000 AED
+- [Квартиры Kanyon at Dubai Maritime City](https://flatmarket.ru/catalog/new/kvartiry-kanyon-at-dubai-maritime-city/) — от 2 400 000 AED
+- [Квартиры Sensia By Beyond at Dubai Maritime City](https://flatmarket.ru/catalog/apartments/kvartiry-sensia-by-beyond-at-dubai-maritime-city/) — от 2 400 000 AED
+- [Квартиры The Mural at Maritime City](https://flatmarket.ru/catalog/new/kvartiry-the-mural-at-maritime-city/) — от 2 470 000 AED
+- [Квартиры Soulever at Dubai Maritime City](https://flatmarket.ru/catalog/new/kvartiry-soulever-at-dubai-maritime-city/) — от 2 530 000 AED
+- [Квартиры Riva Residence](https://flatmarket.ru/catalog/completed-complexes/kvartiry-riva-residence/) — от 2 540 000 AED
+- [Квартиры Harbour Light at Dubai Maritime City](https://flatmarket.ru/catalog/new/kvartiry-harbour-light-at-dubai-maritime-city/) — от 2 600 000 AED
+- [Квартиры Chelsea Residences 2](https://flatmarket.ru/catalog/new/kvartiry-chelsea-residences-2/) — от 2 663 000 AED
+- [Квартиры Franck Muller Yachting](https://flatmarket.ru/catalog/new/kvartiry-franck-muller-yachting/) — от 3 550 000 AED
+- [Квартиры Talea](https://flatmarket.ru/catalog/new/kvartiry-talea/) — от 3 799 000 AED
+- [Квартиры Chelsea Residences](https://flatmarket.ru/catalog/new/kvartiry-chelsea-residences/) — от 4 263 000 AED
+- [Квартиры Harbour Lights](https://flatmarket.ru/catalog/new/kvartiry-harbour-lights/) — от 6 666 000 AED
+- [Офисы 31 Above at Dubai Maritime City](https://flatmarket.ru/catalog/new/ofisy-31-above-at-dubai-maritime-city/) — от 7 480 000 AED
+- [Квартиры Saria](https://flatmarket.ru/catalog/new/kvartiry-saria/) — от 10 739 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Madinat Dubai Almelaheyah.
 
 [← Все районы](../README.md#районы)

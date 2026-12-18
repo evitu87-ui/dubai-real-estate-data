@@ -39,6 +39,12 @@
 | 3 спальни | 127 | 80 000 | 110 000 | 210 000 |
 | 4+ спален | 150 | 180 000 | 210 000 | 281 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Empire Lake Views](https://flatmarket.ru/catalog/new/kvartiry-empire-lake-views/) — от 824 777 AED
+- [Квартиры Parkgreen Residences](https://flatmarket.ru/catalog/new/kvartiry-parkgreen-residences/) — от 869 704 AED
+- [Квартиры Symbolic Altus](https://flatmarket.ru/catalog/new/kvartiry-symbolic-altus/) — от 999 000 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Liwan, Wadi Al Safa 2.
 
 [← Все районы](../README.md#районы)

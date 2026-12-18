@@ -35,6 +35,10 @@
 | 2 спальни | 356 | 126 000 | 148 000 | 165 000 |
 | 3 спальни | 29 | 194 000 | 225 000 | 282 550 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Wasl1 1 Residences](https://flatmarket.ru/catalog/completed-complexes/kvartiry-wasl1-1-residences/) — от 4 511 347 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Kifaf.
 
 [← Все районы](../README.md#районы)

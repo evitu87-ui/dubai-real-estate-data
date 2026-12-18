@@ -36,6 +36,11 @@
 | 2 спальни | 76 | 340 000 | 430 000 | 550 000 |
 | 3 спальни | 49 | 420 000 | 560 000 | 800 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Bluewaters Bay Residence](https://flatmarket.ru/catalog/new/kvartiry-bluewaters-bay-residence/) — от 2 560 000 AED
+- [Квартиры Bluewaters Residence](https://flatmarket.ru/catalog/completed-complexes/kvartiry-bluewaters-residences/) — от 3 519 650 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Marsa Dubai.
 
 [← Все районы](../README.md#районы)

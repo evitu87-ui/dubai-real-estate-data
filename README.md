@@ -129,6 +129,23 @@
 | [Al Barsha](areas/al-barsha.md) | 55 | 2 791 548 | 1 800 | 90,9 |
 | [Al Barsha (I)](areas/al-barsha-i.md) | 55 | 2 791 548 | 1 800 | 90,9 |
 
+## Эмираты
+
+- [Дубай](emirates/dubai.md) — 2 629 комплексов, 113 районов
+- [Абу-Даби](emirates/abu-dhabi.md) — 206 комплексов, 18 районов
+- [Шарджа](emirates/sharjah.md) — 112 комплексов, 11 районов
+- [Рас-эль-Хайма](emirates/ras-al-khaimah.md) — 135 комплексов, 5 районов
+- [Аджман](emirates/ajman.md) — 27 комплексов, 6 районов
+- [Умм-эль-Кайвайн](emirates/umm-al-quwain.md) — 21 комплексов, 2 районов
+
+## Застройщики, метро и карты
+
+- [Застройщики ОАЭ: сделки и проекты](developers/README.md) — 343 компаний, по 41 посчитаны сделки
+- [Жильё у метро Дубая](metro/README.md) — 26 станций
+- [Карта метро Дубая](https://flatmarket.ru/catalog/metro/)
+- [Карта шума от самолётов: Дубай, Абу-Даби, Шарджа](https://flatmarket.ru/catalog/shum/)
+- [Все жилые комплексы каталога](data/uae/complexes.csv) — 3 135 объектов
+
 ## Подборки объектов на Flatmarket
 
 Страницы каталога по типу жилья и району — с ценами сделок, объектами и ответами на частые вопросы.
@@ -198,6 +215,7 @@
 - [`market-monthly-2026.csv`](data/dubai/market-monthly-2026.csv) — Рынок Дубая по месяцам: число сделок, объём, сделки со строящимся жильём (11 строк)
 - [`market-sales-by-bedrooms-2026.csv`](data/dubai/market-sales-by-bedrooms-2026.csv) — Рынок Дубая: цены сделок по числу спален (5 строк)
 - [`market-rent-by-bedrooms-2026.csv`](data/dubai/market-rent-by-bedrooms-2026.csv) — Рынок Дубая: годовая аренда по числу спален (Ejari) (5 строк)
+- [`complexes.csv`](data/uae/complexes.csv) — Жилые комплексы ОАЭ в каталоге Flatmarket: эмират, район, ближайшая станция метро и расстояние, цена от (3135 строк)
 
 Описание полей — в [datapackage.json](datapackage.json). Методика — в [METHODOLOGY.md](METHODOLOGY.md).
 

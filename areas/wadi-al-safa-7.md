@@ -40,6 +40,11 @@
 | 3 спальни | 983 | 125 000 | 163 000 | 240 000 |
 | 4+ спален | 652 | 155 925 | 280 000 | 400 000 |
 
+## Жилые комплексы в каталоге Flatmarket
+
+- [Квартиры Mayfair Nexus](https://flatmarket.ru/catalog/new/kvartiry-mayfair-nexus/) — от 1 240 000 AED
+- [Виллы Athlon](https://flatmarket.ru/catalog/new/villy-athlon/) — от 11 894 651 AED
+
 Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Wadi Al Safa 7.
 
 [← Все районы](../README.md#районы)
