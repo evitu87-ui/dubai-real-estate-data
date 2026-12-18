@@ -1,0 +1,178 @@
+{
+ "title": "Рынок недвижимости Дубая, 2026",
+ "publisher": "Flatmarket",
+ "publisher_url": "https://flatmarket.ru",
+ "page": "https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/",
+ "source": "Dubai Land Department (DLD), реестр сделок",
+ "period_from": "2026-01-01",
+ "period_to": "2026-11-30",
+ "deals": 141031,
+ "volume_aed": 420931746403,
+ "median_price_aed": 1442500,
+ "median_aed_per_sqft": 1736,
+ "offplan_share_pct": 73.3,
+ "monthly": [
+  {
+   "month": "2026-01",
+   "deals": 16788,
+   "volume_aed": 69741675014,
+   "deals_offplan": 12367
+  },
+  {
+   "month": "2026-02",
+   "deals": 16470,
+   "volume_aed": 57467631649,
+   "deals_offplan": 11601
+  },
+  {
+   "month": "2026-03",
+   "deals": 13170,
+   "volume_aed": 41838256184,
+   "deals_offplan": 10289
+  },
+  {
+   "month": "2026-04",
+   "deals": 13445,
+   "volume_aed": 46278258109,
+   "deals_offplan": 10600
+  },
+  {
+   "month": "2026-05",
+   "deals": 9891,
+   "volume_aed": 27248038627,
+   "deals_offplan": 7523
+  },
+  {
+   "month": "2026-06",
+   "deals": 13191,
+   "volume_aed": 29402215597,
+   "deals_offplan": 10062
+  },
+  {
+   "month": "2026-07",
+   "deals": 13195,
+   "volume_aed": 31002150633,
+   "deals_offplan": 9865
+  },
+  {
+   "month": "2026-08",
+   "deals": 11826,
+   "volume_aed": 27635929131,
+   "deals_offplan": 8790
+  },
+  {
+   "month": "2026-09",
+   "deals": 10927,
+   "volume_aed": 27566942155,
+   "deals_offplan": 7790
+  },
+  {
+   "month": "2026-10",
+   "deals": 11380,
+   "volume_aed": 32250984324,
+   "deals_offplan": 7263
+  },
+  {
+   "month": "2026-11",
+   "deals": 10748,
+   "volume_aed": 30499664981,
+   "deals_offplan": 7168
+  }
+ ],
+ "aed_per_sqft_by_quarter": [
+  {
+   "quarter": "2026-Q1",
+   "offplan": 1835,
+   "ready": 1488
+  },
+  {
+   "quarter": "2026-Q2",
+   "offplan": 1785,
+   "ready": 1472
+  },
+  {
+   "quarter": "2026-Q3",
+   "offplan": 1752,
+   "ready": 1458
+  },
+  {
+   "quarter": "2026-Q4",
+   "offplan": 1810,
+   "ready": 1430
+  }
+ ],
+ "sales_by_bedrooms": [
+  {
+   "r": "Studio",
+   "n": 35594,
+   "lo": 513779,
+   "med": 679771,
+   "hi": 1015272
+  },
+  {
+   "r": "1",
+   "n": 45811,
+   "lo": 843555,
+   "med": 1248000,
+   "hi": 2316000
+  },
+  {
+   "r": "2",
+   "n": 25782,
+   "lo": 1319114,
+   "med": 2208789,
+   "hi": 4272621
+  },
+  {
+   "r": "3",
+   "n": 8999,
+   "lo": 2010000,
+   "med": 3525000,
+   "hi": 7644000
+  },
+  {
+   "r": "4+",
+   "n": 7736,
+   "lo": 2746000,
+   "med": 4041590,
+   "hi": 8677560
+  }
+ ],
+ "rent_by_bedrooms": [
+  {
+   "r": "Studio",
+   "n": 72134,
+   "lo": 30000,
+   "med": 43000,
+   "hi": 65000
+  },
+  {
+   "r": "1",
+   "n": 130018,
+   "lo": 43230,
+   "med": 66000,
+   "hi": 114999
+  },
+  {
+   "r": "2",
+   "n": 82070,
+   "lo": 60000,
+   "med": 100000,
+   "hi": 185518
+  },
+  {
+   "r": "3",
+   "n": 35601,
+   "lo": 88000,
+   "med": 156000,
+   "hi": 300000
+  },
+  {
+   "r": "4+",
+   "n": 15815,
+   "lo": 145000,
+   "med": 240000,
+   "hi": 645000
+  }
+ ]
+}

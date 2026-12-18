@@ -1,0 +1,97 @@
+# Flatmarket — открытые данные по рынку недвижимости Дубая
+
+> Сводная статистика реальных сделок (Dubai Land Department) и аренды (Ejari) по районам Дубая за 2026 год. Считает Flatmarket (https://flatmarket.ru) — каталог и аналитика недвижимости ОАЭ на русском языке. Данные по районам — по 16.12.2026. Лицензия CC BY 4.0, атрибуция: «Flatmarket по данным DLD», ссылка https://flatmarket.ru.
+
+С 01.01.2026 по 30.11.2026 в Дубае зарегистрирована 141 031 сделка купли-продажи на 420,9 млрд AED. Медианная цена сделки — 1 442 500 AED, медиана за кв. фут — 1 736 AED, доля строящегося жилья — 73,3%.
+
+## Данные
+- [areas-sales-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/areas-sales-2026.csv): Сделки купли-продажи по районам Дубая: число сделок, объём, медианная цена, медиана за кв. фут, доля строящегося жилья
+- [developers-sales-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/developers-sales-2026.csv): Сделки по проектам застройщиков из каталога Flatmarket (не все проекты компании — см. scope_note)
+- [areas-sales-by-bedrooms-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/areas-sales-by-bedrooms-2026.csv): Цены сделок по районам и числу спален: 10-й процентиль, медиана, 90-й процентиль
+- [areas-sales-by-type-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/areas-sales-by-type-2026.csv): Цены сделок по районам и типу жилья: квартиры (apartments), виллы и таунхаусы (villas_townhouses)
+- [areas-quarterly-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/areas-quarterly-2026.csv): Поквартальная динамика по районам: сделки и цена за кв. фут (строящееся и готовое жильё), аренда
+- [areas-rent-by-bedrooms-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/areas-rent-by-bedrooms-2026.csv): Годовая аренда по районам и числу спален (договоры Ejari): 10-й процентиль, медиана, 90-й процентиль
+- [market-monthly-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/market-monthly-2026.csv): Рынок Дубая по месяцам: число сделок, объём, сделки со строящимся жильём
+- [market-sales-by-bedrooms-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/market-sales-by-bedrooms-2026.csv): Рынок Дубая: цены сделок по числу спален
+- [market-rent-by-bedrooms-2026.csv](https://raw.githubusercontent.com/evitu87-ui/dubai-real-estate-data/main/data/dubai/market-rent-by-bedrooms-2026.csv): Рынок Дубая: годовая аренда по числу спален (Ejari)
+
+## Районы
+- [Madinat Al Mataar (I)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/madinat-al-mataar-i.html): 14 512 сделок, медиана 982 500 AED, 1 662 AED/кв. фут
+- [Dubai South (Dubai World Central)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubai-south-dubai-world-central.html): 14 146 сделок, медиана 850 000 AED, 1 637 AED/кв. фут
+- [Jumeirah Village Circle (JVC)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dzhumeyra-villadzh-serkl.html): 9 952 сделок, медиана 1 030 000 AED, 1 488 AED/кв. фут
+- [Dubai Land Residence Complex](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubai-land-residence-complex.html): 6 724 сделок, медиана 919 098 AED, 1 441 AED/кв. фут
+- [Business Bay](https://evitu87-ui.github.io/dubai-real-estate-data/areas/biznes-bey-bisness-bay.html): 6 171 сделок, медиана 2 200 000 AED, 2 438 AED/кв. фут
+- [Al Barsha South Fourth](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-barsha-south-fourth.html): 5 808 сделок, медиана 1 002 731 AED, 1 477 AED/кв. фут
+- [Jabal Ali First](https://evitu87-ui.github.io/dubai-real-estate-data/areas/jabal-ali-first.html): 5 269 сделок, медиана 1 500 000 AED, 1 550 AED/кв. фут
+- [Majan](https://evitu87-ui.github.io/dubai-real-estate-data/areas/majan.html): 5 155 сделок, медиана 930 000 AED, 1 490 AED/кв. фут
+- [Wadi Al Safa 5](https://evitu87-ui.github.io/dubai-real-estate-data/areas/wadi-al-safa-5.html): 4 394 сделок, медиана 1 111 316 AED, 1 452 AED/кв. фут
+- [Dubai Islands](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubai-island-a.html): 4 281 сделок, медиана 2 999 548 AED, 2 737 AED/кв. фут
+- [DAMAC Islands](https://evitu87-ui.github.io/dubai-real-estate-data/areas/damac-islands.html): 4 219 сделок, медиана 2 904 000 AED, 1 822 AED/кв. фут
+- [Jabal Ali Industrial Second](https://evitu87-ui.github.io/dubai-real-estate-data/areas/jabal-ali-industrial-second.html): 3 977 сделок, медиана 781 853 AED, 1 735 AED/кв. фут
+- [Al Furjan](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-furjan.html): 3 439 сделок, медиана 1 787 520 AED, 1 586 AED/кв. фут
+- [Dubai Creek Harbour (The Lagoons)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubai-creek-harbour-the-lagoons.html): 3 355 сделок, медиана 2 650 000 AED, 2 554 AED/кв. фут
+- [Damac Lagoons (Al Hebiah 5)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-hebiah-5.html): 3 316 сделок, медиана 1 261 970 AED, 1 726 AED/кв. фут
+- [Arjan](https://evitu87-ui.github.io/dubai-real-estate-data/areas/arjan.html): 3 170 сделок, медиана 951 500 AED, 1 568 AED/кв. фут
+- [Motor City](https://evitu87-ui.github.io/dubai-real-estate-data/areas/motor-city.html): 3 145 сделок, медиана 1 100 000 AED, 1 695 AED/кв. фут
+- [Jumeirah Village Triangle (JVT)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/jumeirah-village-triangle.html): 2 913 сделок, медиана 1 137 046 AED, 1 647 AED/кв. фут
+- [DPC (Dubai Production City)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dpc-dubai-production-city.html): 2 857 сделок, медиана 950 000 AED, 1 362 AED/кв. фут
+- [Dubai Sports City](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubai-sport-city.html): 2 545 сделок, медиана 951 950 AED, 1 325 AED/кв. фут
+- [City of Arabia](https://evitu87-ui.github.io/dubai-real-estate-data/areas/city-of-arabia.html): 2 251 сделок, медиана 598 000 AED, 1 692 AED/кв. фут
+- [Dubai Marina](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubay-marina.html): 2 237 сделок, медиана 2 100 000 AED, 1 919 AED/кв. фут
+- [Jumeirah Lake Towers (JLT)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dzhumeyra-leyk-tauers.html): 2 092 сделок, медиана 1 703 505 AED, 1 700 AED/кв. фут
+- [International City](https://evitu87-ui.github.io/dubai-real-estate-data/areas/international-city.html): 2 082 сделок, медиана 725 000 AED, 1 048 AED/кв. фут
+- [Dubai Hills Estate (DHE)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubay-khils-esteyt.html): 2 058 сделок, медиана 2 500 000 AED, 2 364 AED/кв. фут
+- [Downtown/Dubai](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dauntaun-dubay-dauntaun-burdzh-dubay.html): 2 039 сделок, медиана 3 125 000 AED, 2 833 AED/кв. фут
+- [Burj Khalifa/Downtown Dubai, District](https://evitu87-ui.github.io/dubai-real-estate-data/areas/burdzh-khalifa.html): 2 039 сделок, медиана 3 125 000 AED, 2 833 AED/кв. фут
+- [Al Merkadh](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-merkadh.html): 1 711 сделок, медиана 1 484 560 AED, 2 003 AED/кв. фут
+- [Nad Al Sheba](https://evitu87-ui.github.io/dubai-real-estate-data/areas/nadd-al-sheba.html): 1 559 сделок, медиана 2 447 000 AED, 2 756 AED/кв. фут
+- [Maritime City](https://evitu87-ui.github.io/dubai-real-estate-data/areas/maritime-city.html): 1 493 сделок, медиана 2 654 000 AED, 3 174 AED/кв. фут
+- [Meydan](https://evitu87-ui.github.io/dubai-real-estate-data/areas/meyda.html): 1 493 сделок, медиана 1 106 700 AED, 2 056 AED/кв. фут
+- [DAMAC Hills (Akoya by DAMAC)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/damac-hills-akoya-by-damac.html): 1 481 сделок, медиана 1 266 210 AED, 1 681 AED/кв. фут
+- [Al Barsha South Fifth](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-barsha-south-fifth.html): 1 452 сделок, медиана 1 080 000 AED, 1 613 AED/кв. фут
+- [Al Warsan](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-warsan.html): 1 341 сделок, медиана 508 250 AED, 846 AED/кв. фут
+- [Al Satwa](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-satwa.html): 1 339 сделок, медиана 1 492 634 AED, 2 275 AED/кв. фут
+- [Dubai Studio City](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubay-studio-siti.html): 1 328 сделок, медиана 666 450 AED, 1 526 AED/кв. фут
+- [Dubai Science Park](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubai-science-park.html): 1 322 сделок, медиана 1 054 808 AED, 1 738 AED/кв. фут
+- [Damac Hills 2 (Akoya)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/akoya.html): 1 201 сделок, медиана 1 650 000 AED, 1 063 AED/кв. фут
+- [Dubai Investment Park 1&2](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubai-investment-park-1-2.html): 1 161 сделок, медиана 2 058 000 AED, 1 543 AED/кв. фут
+- [Meydan Horizon](https://evitu87-ui.github.io/dubai-real-estate-data/areas/meydan-horizon.html): 1 083 сделок, медиана 2 117 352 AED, 2 378 AED/кв. фут
+- [Palm Jumeirah](https://evitu87-ui.github.io/dubai-real-estate-data/areas/palma-dzhumeyra-palm-jumeirah.html): 1 033 сделок, медиана 5 900 000 AED, 3 549 AED/кв. фут
+- [Liwan](https://evitu87-ui.github.io/dubai-real-estate-data/areas/liwan.html): 1 032 сделок, медиана 900 063 AED, 1 065 AED/кв. фут
+- [Al Wasl](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-vasl.html): 995 сделок, медиана 3 447 000 AED, 3 219 AED/кв. фут
+- [Sobha Hartland 2](https://evitu87-ui.github.io/dubai-real-estate-data/areas/sobha-hartland-2.html): 981 сделок, медиана 2 180 075 AED, 2 860 AED/кв. фут
+- [The Heights Country Club & Wellness](https://evitu87-ui.github.io/dubai-real-estate-data/areas/the-heights-country-club.html): 958 сделок, медиана 7 887 929 AED, 1 481 AED/кв. фут
+- [Sobha Hartland (MBR)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/sobha-hartland-mbr.html): 880 сделок, медиана 1 747 378 AED, 2 002 AED/кв. фут
+- [Jumeirah Islands](https://evitu87-ui.github.io/dubai-real-estate-data/areas/jumeirah-islands.html): 861 сделок, медиана 2 287 828 AED, 2 525 AED/кв. фут
+- [Al Hebiah Second](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-hebiah-second.html): 756 сделок, медиана 566 220 AED, 1 521 AED/кв. фут
+- [Dubai Silicon Oasis](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubai-silicon-oasis.html): 704 сделок, медиана 1 458 216 AED, 1 391 AED/кв. фут
+- [Saih Shuaib 1](https://evitu87-ui.github.io/dubai-real-estate-data/areas/saih-shuaib-1.html): 674 сделок, медиана 6 277 500 AED, 2 235 AED/кв. фут
+- [The Oasis by Emaar](https://evitu87-ui.github.io/dubai-real-estate-data/areas/the-oasis-by-emaar.html): 653 сделок, медиана 15 831 888 AED, 1 772 AED/кв. фут
+- [Town Square](https://evitu87-ui.github.io/dubai-real-estate-data/areas/town-square.html): 611 сделок, медиана 1 200 000 AED, 1 321 AED/кв. фут
+- [Jumeirah Golf Estates (JGE)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dzhumeyra-golf-esteyts.html): 598 сделок, медиана 12 226 000 AED, 1 998 AED/кв. фут
+- [Dubai Harbour](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubai-harbour.html): 593 сделок, медиана 5 026 055 AED, 3 990 AED/кв. фут
+- [Wadi Al Safa 7](https://evitu87-ui.github.io/dubai-real-estate-data/areas/wadi-al-safa-7.html): 548 сделок, медиана 1 517 559 AED, 1 306 AED/кв. фут
+- [Living Legends](https://evitu87-ui.github.io/dubai-real-estate-data/areas/living-legends.html): 526 сделок, медиана 1 065 502 AED, 1 288 AED/кв. фут
+- [Mudon](https://evitu87-ui.github.io/dubai-real-estate-data/areas/mudon-mudon.html): 507 сделок, медиана 3 650 000 AED, 1 625 AED/кв. фут
+- [Discovery Gardens](https://evitu87-ui.github.io/dubai-real-estate-data/areas/discovery-gardens.html): 480 сделок, медиана 730 000 AED, 1 022 AED/кв. фут
+- [Al Sufouh (II)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-sufouh-ii.html): 477 сделок, медиана 2 693 040 AED, 2 676 AED/кв. фут
+- [Al Kifaf](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-kifaf.html): 401 сделок, медиана 2 841 777 AED, 2 218 AED/кв. фут
+- [Dubai Water Canal](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubai-water-canal.html): 371 сделок, медиана 2 791 100 AED, 2 967 AED/кв. фут
+- [Tilal Al Ghaf](https://evitu87-ui.github.io/dubai-real-estate-data/areas/tilal-al-ghaf.html): 307 сделок, медиана 8 200 000 AED, 2 236 AED/кв. фут
+- [Emirates Hills 2](https://evitu87-ui.github.io/dubai-real-estate-data/areas/emirates-hills-2.html): 303 сделок, медиана 2 140 000 AED, 1 882 AED/кв. фут
+- [Mina Rashid](https://evitu87-ui.github.io/dubai-real-estate-data/areas/mina-rashid.html): 278 сделок, медиана 2 392 888 AED, 2 780 AED/кв. фут
+- [Dubai Industrial City](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dubai-industrial-city.html): 257 сделок, медиана 609 328 AED, 1 457 AED/кв. фут
+- [Emaar South](https://evitu87-ui.github.io/dubai-real-estate-data/areas/emaar-south.html): 242 сделок, медиана 2 250 000 AED, 1 320 AED/кв. фут
+- [Jumeirah Beach Residence](https://evitu87-ui.github.io/dubai-real-estate-data/areas/dzhumeyra-bich-rezidens.html): 219 сделок, медиана 3 300 000 AED, 2 175 AED/кв. фут
+- [Al Barari](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-barari.html): 199 сделок, медиана 6 200 000 AED, 2 941 AED/кв. фут
+- [Remraam](https://evitu87-ui.github.io/dubai-real-estate-data/areas/remraam.html): 198 сделок, медиана 800 000 AED, 954 AED/кв. фут
+- [City Walk](https://evitu87-ui.github.io/dubai-real-estate-data/areas/city-walk.html): 193 сделок, медиана 4 350 000 AED, 2 675 AED/кв. фут
+- [The Valley](https://evitu87-ui.github.io/dubai-real-estate-data/areas/the-valley.html): 71 сделок, медиана 2 950 000 AED, 1 365 AED/кв. фут
+- [Mohammed Bin Rashid Al Maktoum City District 11](https://evitu87-ui.github.io/dubai-real-estate-data/areas/mokhammed-bin-rashid-siti.html): 69 сделок, медиана 7 400 000 AED, 1 422 AED/кв. фут
+- [Bluewaters Island](https://evitu87-ui.github.io/dubai-real-estate-data/areas/bluewaters.html): 65 сделок, медиана 6 117 000 AED, 4 140 AED/кв. фут
+- [Al Barsha](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-barsha.html): 55 сделок, медиана 2 791 548 AED, 1 800 AED/кв. фут
+- [Al Barsha (I)](https://evitu87-ui.github.io/dubai-real-estate-data/areas/al-barsha-i.html): 55 сделок, медиана 2 791 548 AED, 1 800 AED/кв. фут
+
+## Материалы Flatmarket
+- [Рынок недвижимости ОАЭ: разбор с графиками](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/)
+- [Каталог гайдов, исследований и аналитики](https://github.com/evitu87-ui/dubai-real-estate-data/blob/main/guides/README.md)

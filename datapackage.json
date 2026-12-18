@@ -1,0 +1,438 @@
+{
+ "name": "dubai-real-estate-data",
+ "title": "Открытые данные Flatmarket: рынок недвижимости Дубая",
+ "description": "С 01.01.2026 по 30.11.2026 в Дубае зарегистрирована 141 031 сделка купли-продажи на 420,9 млрд AED. Медианная цена сделки — 1 442 500 AED, медиана за кв. фут — 1 736 AED, доля строящегося жилья — 73,3%.",
+ "homepage": "https://flatmarket.ru",
+ "version": "2026-12-16",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Dubai Land Department",
+   "path": "https://dubailand.gov.ae/"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Flatmarket",
+   "path": "https://flatmarket.ru",
+   "role": "author"
+  }
+ ],
+ "keywords": [
+  "Dubai",
+  "real estate",
+  "DLD",
+  "transactions",
+  "rent",
+  "недвижимость Дубая",
+  "цены сделок"
+ ],
+ "resources": [
+  {
+   "name": "areas-sales-2026",
+   "path": "data/dubai/areas-sales-2026.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Сделки купли-продажи по районам Дубая: число сделок, объём, медианная цена, медиана за кв. фут, доля строящегося жилья",
+   "schema": {
+    "fields": [
+     {
+      "name": "code",
+      "description": "Код раздела на flatmarket.ru"
+     },
+     {
+      "name": "name",
+      "description": "Название района или застройщика"
+     },
+     {
+      "name": "deals",
+      "description": "Число сделок купли-продажи"
+     },
+     {
+      "name": "volume_aed",
+      "description": "Сумма сделок, AED"
+     },
+     {
+      "name": "median_price_aed",
+      "description": "Медианная цена сделки, AED"
+     },
+     {
+      "name": "median_aed_per_sqft",
+      "description": "Медианная цена за кв. фут, AED"
+     },
+     {
+      "name": "offplan_share_pct",
+      "description": "Доля сделок со строящимся жильём, %"
+     },
+     {
+      "name": "dld_zones",
+      "description": "Зоны DLD, вошедшие в расчёт"
+     },
+     {
+      "name": "period_from",
+      "description": "Начало периода"
+     },
+     {
+      "name": "period_to",
+      "description": "Дата последней сделки в расчёте"
+     },
+     {
+      "name": "flatmarket_url",
+      "description": "Страница на flatmarket.ru"
+     },
+     {
+      "name": "scope_note",
+      "description": "Оговорка об охвате"
+     }
+    ]
+   }
+  },
+  {
+   "name": "developers-sales-2026",
+   "path": "data/dubai/developers-sales-2026.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Сделки по проектам застройщиков из каталога Flatmarket (не все проекты компании — см. scope_note)",
+   "schema": {
+    "fields": [
+     {
+      "name": "code",
+      "description": "Код раздела на flatmarket.ru"
+     },
+     {
+      "name": "name",
+      "description": "Название района или застройщика"
+     },
+     {
+      "name": "deals",
+      "description": "Число сделок купли-продажи"
+     },
+     {
+      "name": "volume_aed",
+      "description": "Сумма сделок, AED"
+     },
+     {
+      "name": "median_price_aed",
+      "description": "Медианная цена сделки, AED"
+     },
+     {
+      "name": "median_aed_per_sqft",
+      "description": "Медианная цена за кв. фут, AED"
+     },
+     {
+      "name": "offplan_share_pct",
+      "description": "Доля сделок со строящимся жильём, %"
+     },
+     {
+      "name": "dld_zones",
+      "description": "Зоны DLD, вошедшие в расчёт"
+     },
+     {
+      "name": "period_from",
+      "description": "Начало периода"
+     },
+     {
+      "name": "period_to",
+      "description": "Дата последней сделки в расчёте"
+     },
+     {
+      "name": "flatmarket_url",
+      "description": "Страница на flatmarket.ru"
+     },
+     {
+      "name": "scope_note",
+      "description": "Оговорка об охвате"
+     }
+    ]
+   }
+  },
+  {
+   "name": "areas-sales-by-bedrooms-2026",
+   "path": "data/dubai/areas-sales-by-bedrooms-2026.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Цены сделок по районам и числу спален: 10-й процентиль, медиана, 90-й процентиль",
+   "schema": {
+    "fields": [
+     {
+      "name": "code",
+      "description": "Код раздела на flatmarket.ru"
+     },
+     {
+      "name": "name",
+      "description": "Название района или застройщика"
+     },
+     {
+      "name": "bedrooms",
+      "description": "Число спален (Studio, 1, 2, 3, 4+)"
+     },
+     {
+      "name": "deals",
+      "description": "Число сделок купли-продажи"
+     },
+     {
+      "name": "p10_price_aed",
+      "description": "10-й процентиль цены, AED"
+     },
+     {
+      "name": "median_price_aed",
+      "description": "Медианная цена сделки, AED"
+     },
+     {
+      "name": "p90_price_aed",
+      "description": "90-й процентиль цены, AED"
+     },
+     {
+      "name": "period_to",
+      "description": "Дата последней сделки в расчёте"
+     },
+     {
+      "name": "flatmarket_url",
+      "description": "Страница на flatmarket.ru"
+     }
+    ]
+   }
+  },
+  {
+   "name": "areas-sales-by-type-2026",
+   "path": "data/dubai/areas-sales-by-type-2026.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Цены сделок по районам и типу жилья: квартиры (apartments), виллы и таунхаусы (villas_townhouses)",
+   "schema": {
+    "fields": [
+     {
+      "name": "code",
+      "description": "Код раздела на flatmarket.ru"
+     },
+     {
+      "name": "name",
+      "description": "Название района или застройщика"
+     },
+     {
+      "name": "property_group",
+      "description": "Тип жилья: apartments — квартиры; villas_townhouses — виллы и таунхаусы"
+     },
+     {
+      "name": "deals",
+      "description": "Число сделок купли-продажи"
+     },
+     {
+      "name": "median_price_aed",
+      "description": "Медианная цена сделки, AED"
+     },
+     {
+      "name": "median_aed_per_sqft",
+      "description": "Медианная цена за кв. фут, AED"
+     },
+     {
+      "name": "offplan_share_pct",
+      "description": "Доля сделок со строящимся жильём, %"
+     },
+     {
+      "name": "period_to",
+      "description": "Дата последней сделки в расчёте"
+     },
+     {
+      "name": "flatmarket_url",
+      "description": "Страница на flatmarket.ru"
+     }
+    ]
+   }
+  },
+  {
+   "name": "areas-quarterly-2026",
+   "path": "data/dubai/areas-quarterly-2026.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Поквартальная динамика по районам: сделки и цена за кв. фут (строящееся и готовое жильё), аренда",
+   "schema": {
+    "fields": [
+     {
+      "name": "code",
+      "description": "Код раздела на flatmarket.ru"
+     },
+     {
+      "name": "name",
+      "description": "Название района или застройщика"
+     },
+     {
+      "name": "quarter",
+      "description": "Квартал"
+     },
+     {
+      "name": "deals_offplan",
+      "description": "Сделок со строящимся жильём"
+     },
+     {
+      "name": "deals_ready",
+      "description": "Сделок с готовым жильём"
+     },
+     {
+      "name": "median_aed_per_sqft_offplan",
+      "description": "Медиана за кв. фут, строящееся, AED"
+     },
+     {
+      "name": "median_aed_per_sqft_ready",
+      "description": "Медиана за кв. фут, готовое, AED"
+     },
+     {
+      "name": "rent_contracts",
+      "description": "Число договоров аренды"
+     },
+     {
+      "name": "median_rent_aed_per_year",
+      "description": "Медианная годовая аренда, AED"
+     }
+    ]
+   }
+  },
+  {
+   "name": "areas-rent-by-bedrooms-2026",
+   "path": "data/dubai/areas-rent-by-bedrooms-2026.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Годовая аренда по районам и числу спален (договоры Ejari): 10-й процентиль, медиана, 90-й процентиль",
+   "schema": {
+    "fields": [
+     {
+      "name": "code",
+      "description": "Код раздела на flatmarket.ru"
+     },
+     {
+      "name": "name",
+      "description": "Название района или застройщика"
+     },
+     {
+      "name": "bedrooms",
+      "description": "Число спален (Studio, 1, 2, 3, 4+)"
+     },
+     {
+      "name": "contracts",
+      "description": "Число договоров аренды"
+     },
+     {
+      "name": "p10_rent_aed_per_year",
+      "description": "10-й процентиль годовой аренды, AED"
+     },
+     {
+      "name": "median_rent_aed_per_year",
+      "description": "Медианная годовая аренда, AED"
+     },
+     {
+      "name": "p90_rent_aed_per_year",
+      "description": "90-й процентиль годовой аренды, AED"
+     },
+     {
+      "name": "flatmarket_url",
+      "description": "Страница на flatmarket.ru"
+     }
+    ]
+   }
+  },
+  {
+   "name": "market-monthly-2026",
+   "path": "data/dubai/market-monthly-2026.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Рынок Дубая по месяцам: число сделок, объём, сделки со строящимся жильём",
+   "schema": {
+    "fields": [
+     {
+      "name": "month",
+      "description": "Месяц"
+     },
+     {
+      "name": "deals",
+      "description": "Число сделок купли-продажи"
+     },
+     {
+      "name": "volume_aed",
+      "description": "Сумма сделок, AED"
+     },
+     {
+      "name": "deals_offplan",
+      "description": "Сделок со строящимся жильём"
+     }
+    ]
+   }
+  },
+  {
+   "name": "market-sales-by-bedrooms-2026",
+   "path": "data/dubai/market-sales-by-bedrooms-2026.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Рынок Дубая: цены сделок по числу спален",
+   "schema": {
+    "fields": [
+     {
+      "name": "bedrooms",
+      "description": "Число спален (Studio, 1, 2, 3, 4+)"
+     },
+     {
+      "name": "deals",
+      "description": "Число сделок купли-продажи"
+     },
+     {
+      "name": "p10_price_aed",
+      "description": "10-й процентиль цены, AED"
+     },
+     {
+      "name": "median_price_aed",
+      "description": "Медианная цена сделки, AED"
+     },
+     {
+      "name": "p90_price_aed",
+      "description": "90-й процентиль цены, AED"
+     }
+    ]
+   }
+  },
+  {
+   "name": "market-rent-by-bedrooms-2026",
+   "path": "data/dubai/market-rent-by-bedrooms-2026.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Рынок Дубая: годовая аренда по числу спален (Ejari)",
+   "schema": {
+    "fields": [
+     {
+      "name": "bedrooms",
+      "description": "Число спален (Studio, 1, 2, 3, 4+)"
+     },
+     {
+      "name": "contracts",
+      "description": "Число договоров аренды"
+     },
+     {
+      "name": "p10_rent_aed_per_year",
+      "description": "10-й процентиль годовой аренды, AED"
+     },
+     {
+      "name": "median_rent_aed_per_year",
+      "description": "Медианная годовая аренда, AED"
+     },
+     {
+      "name": "p90_rent_aed_per_year",
+      "description": "90-й процентиль годовой аренды, AED"
+     }
+    ]
+   }
+  }
+ ]
+}
