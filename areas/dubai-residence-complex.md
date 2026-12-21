@@ -13,6 +13,6 @@
 - [Квартиры Celesto 2](https://flatmarket.ru/catalog/new/kvartiry-celesto-2/) — от 987 350 AED
 - [Квартиры Celesto Tower](https://flatmarket.ru/catalog/new/kvartiry-celesto-tower/) — от 1 211 536 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

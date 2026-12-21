@@ -15,6 +15,6 @@
 - [Квартиры Casa](https://flatmarket.ru/catalog/new/kvartiry-casa/) — от 2 998 000 AED
 - [Коммерческая Butterfly Building](https://flatmarket.ru/catalog/commercial-property/kommercheskaya-butterfly-building/)
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

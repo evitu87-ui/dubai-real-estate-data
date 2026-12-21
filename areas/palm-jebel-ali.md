@@ -14,6 +14,6 @@
 - [Виллы Porcelain Roses Collection Villas at Palm Jebel Ali](https://flatmarket.ru/catalog/villas/villy-porcelain-roses-collection-villas-at-palm-jebel-ali/) — от 32 000 000 AED
 - [Виллы The Coral Collection by Nakheel](https://flatmarket.ru/catalog/new/villy-the-coral-collection-by-nakheel/) — от 47 900 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

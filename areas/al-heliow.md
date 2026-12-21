@@ -8,6 +8,6 @@
 
 - [Квартиры Sky Gardens Tower](https://flatmarket.ru/catalog/new/kvartiry-sky-gardens-tower/) — от 705 038 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

@@ -17,6 +17,6 @@
 - [Таунхаусы Maysan at Al Reem Island Abu-Dhabi](https://flatmarket.ru/catalog/new/taunkhausy-maysan-at-al-reem-island-abu-dhabi/) — от 3 300 000 AED
 - [Таунхаусы Thoraya at Al Reem Island  Abu-Dhabi](https://flatmarket.ru/catalog/new/taunkhausy-thoraya-at-al-reem-island-abu-dhabi/) — от 3 700 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

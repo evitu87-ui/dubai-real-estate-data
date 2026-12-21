@@ -11,6 +11,6 @@
 - [Таунхаусы The Greens at Sobha Sanctuary](https://flatmarket.ru/catalog/new/taunkhausy-the-greens-at-sobha-sanctuary/) — от 4 057 383 AED
 - [Таунхаусы The Willows at Sobha Sanctuary](https://flatmarket.ru/catalog/new/taunkhausy-the-willows-at-sobha-sanctuary/) — от 4 057 383 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

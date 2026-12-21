@@ -11,6 +11,6 @@
 - [Виллы Bloom Living Seville](https://flatmarket.ru/catalog/new/villy-bloom-living-seville/) — от 7 613 000 AED
 - [Виллы Bloom Living Malaga](https://flatmarket.ru/catalog/villas/villy-bloom-living-malaga/) — от 8 771 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

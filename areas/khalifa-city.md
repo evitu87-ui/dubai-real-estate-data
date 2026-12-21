@@ -11,6 +11,6 @@
 - [Таунхаусы Reportage Village Khalifa City](https://flatmarket.ru/catalog/new/taunkhausy-reportage-village-khalifa-city/) — от 4 434 120 AED
 - [Квартиры Al Forsan Village](https://flatmarket.ru/catalog/completed-complexes/kvartiry-al-forsan-village/)
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

@@ -8,6 +8,6 @@
 
 - [Квартиры Nikki Beach Residences](https://flatmarket.ru/catalog/completed-complexes/kvartiry-v-nikki-beach-residences-/) — от 7 400 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

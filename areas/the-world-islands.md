@@ -25,6 +25,6 @@
 - [Виллы Sweden Island](https://flatmarket.ru/catalog/villas/villy-sweden-island/) — от 125 000 000 AED
 - [Виллы Sweden Waterfront Villas at the World Islands](https://flatmarket.ru/catalog/villas/villy-sweden-waterfront-villas-world-islands/) — от 125 000 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

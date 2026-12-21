@@ -25,6 +25,6 @@
 - [Квартиры Waldorf Astoria Residences](https://flatmarket.ru/catalog/new/kvartiry-waldorf-astoria-residences/) — от 8 400 000 AED
 - [Квартиры Marina Residence](https://flatmarket.ru/catalog/new/kvartiry-marina-residence/)
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

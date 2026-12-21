@@ -23,6 +23,6 @@
 - [Виллы Palm Grove Villas by Sobha](https://flatmarket.ru/catalog/new/villy-palm-grove-villas-by-sobha/) — от 10 500 000 AED
 - [Виллы Siniya Island](https://flatmarket.ru/catalog/new/villy-siniya-island/) — от 10 746 494 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

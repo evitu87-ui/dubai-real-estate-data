@@ -12,6 +12,6 @@
 - [Квартиры Pier Point](https://flatmarket.ru/catalog/new/kvartiry-pier-point/) — от 3 193 888 AED
 - [Квартиры Ocean Cove](https://flatmarket.ru/catalog/new/kvartiry-ocean-cove/) — от 3 229 888 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

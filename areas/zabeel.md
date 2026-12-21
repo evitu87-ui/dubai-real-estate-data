@@ -10,6 +10,6 @@
 - [Квартиры Park Views Residences by Wasl](https://flatmarket.ru/catalog/new/kvartiry-park-views-residences-by-wasl/) — от 1 768 000 AED
 - [Квартиры The Edit at d3](https://flatmarket.ru/catalog/new/kvartiry-the-edit-at-d3/) — от 4 146 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

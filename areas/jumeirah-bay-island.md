@@ -13,6 +13,6 @@
 - [Пентхаусы Bvlgari Light House Tower](https://flatmarket.ru/catalog/new/pentkhausy-bvlgari-light-house-tower/) — от 64 000 000 AED
 - [Виллы Sea Mirror Villas at Jumeirah Bay Island](https://flatmarket.ru/catalog/new/villy-sea-mirror-villas-at-jumeirah-bay-island/) — от 138 000 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

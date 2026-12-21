@@ -9,6 +9,6 @@
 - [Таунхаусы Khalid Bin Sultan City](https://flatmarket.ru/catalog/new/taunkhausy-khalid-bin-sultan-city/) — от 2 393 000 AED
 - [Таунхаусы Masaar 3 Phases 1 and 2](https://flatmarket.ru/catalog/new/taunkhausy-masaar-3-phases-1-and-2/) — от 2 845 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

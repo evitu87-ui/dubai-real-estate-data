@@ -11,6 +11,6 @@
 - [Квартиры Hilton Residences](https://flatmarket.ru/catalog/new/kvartiry-hilton-residences/) — от 3 201 000 AED
 - [Квартиры Kanyon by Beyond](https://flatmarket.ru/catalog/new/kvartiry-kanyon-by-beyond/) — от 3 745 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

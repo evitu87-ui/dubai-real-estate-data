@@ -12,6 +12,6 @@
 - [Таунхаусы Exclusive Jebel Ali Village Townhouses](https://flatmarket.ru/catalog/townhouses/taunkhausy-exclusive-jebel-ali-village-townhouses/) — от 2 400 000 AED
 - [Таунхаусы Lunaya by Zaya](https://flatmarket.ru/catalog/new/taunkhausy-lunaya-by-zaya/) — от 5 220 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

@@ -14,6 +14,6 @@
 - [Квартиры Design Quarter](https://flatmarket.ru/catalog/new/kvartiry-design-quarter/) — от 6 614 000 AED
 - [Квартиры Atelis](https://flatmarket.ru/catalog/new/kvartiry-atelis/) — от 8 430 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

@@ -10,6 +10,6 @@
 - [Таунхаусы Baia](https://flatmarket.ru/catalog/new/taunkhausy-baia/) — от 4 370 889 AED
 - [Виллы Manchester City Yas Residences by Ohana (Villas)](https://flatmarket.ru/catalog/new/villy-manchester-city-yas-residences-by-ohana-villas/) — от 4 750 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

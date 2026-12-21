@@ -10,6 +10,6 @@
 - [Квартиры The Element at Sobha One](https://flatmarket.ru/catalog/new/kvartiry-the-element-at-sobha-one/) — от 1 830 925 AED
 - [Квартиры Sanctuary](https://flatmarket.ru/catalog/new/kvartiry-sanctuary/) — от 1 840 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

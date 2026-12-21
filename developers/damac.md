@@ -1,6 +1,6 @@
 # DAMAC: цены сделок и аренда, 2026
 
-По проектам застройщика DAMAC из каталога Flatmarket с 01.01.2026 по 16.12.2026 в Дубае зарегистрировано 2 373 сделок купли-продажи на 6 123 528 782 AED. Медианная цена сделки — 2 300 000 AED, медиана за кв. фут — 1 730 AED. Посчитано по 39 проектам застройщика из каталога Flatmarket, у которых есть сделки в DLD в этом году, — это не все проекты компании.
+По проектам застройщика DAMAC из каталога Flatmarket с 01.01.2026 по 17.12.2026 в Дубае зарегистрировано 2 377 сделок купли-продажи на 6 129 718 783 AED. Медианная цена сделки — 2 300 000 AED, медиана за кв. фут — 1 730 AED. Посчитано по 39 проектам застройщика из каталога Flatmarket, у которых есть сделки в DLD в этом году, — это не все проекты компании.
 
 Объекты, карта и подробный разбор застройщика — на странице [DAMAC на Flatmarket](https://flatmarket.ru/catalog/damac/). Общая картина — [рынок недвижимости ОАЭ](https://flatmarket.ru/catalog/rynok-nedvizhimosti-oae/).
 
@@ -9,8 +9,8 @@
 | Спальни | Сделок | 10% дешевле | Медиана | 10% дороже |
 |---|---|---|---|---|
 | студия | 249 | 509 400 | 779 340 | 955 273 |
-| 1 спальня | 622 | 1 020 000 | 1 254 975 | 1 649 160 |
-| 2 спальни | 257 | 1 380 000 | 2 082 240 | 3 358 280 |
+| 1 спальня | 624 | 1 020 000 | 1 254 975 | 1 651 512 |
+| 2 спальни | 258 | 1 385 000 | 2 078 400 | 3 354 960 |
 | 3 спальни | 76 | 2 350 000 | 3 287 953 | 14 404 960 |
 | 4+ спален | 471 | 2 541 600 | 2 845 920 | 4 492 000 |
 
@@ -21,18 +21,18 @@
 | Q1 | 704 | 137 | 1 772 | 1 491 |
 | Q2 | 323 | 103 | 1 681 | 1 388 |
 | Q3 | 564 | 112 | 1 774 | 1 378 |
-| Q4 | 335 | 95 | 1 700 | 1 460 |
+| Q4 | 336 | 98 | 1 699 | 1 458 |
 
 ## Годовая аренда по числу спален, AED (договоры Ejari)
 
 | Спальни | Договоров | 10% дешевле | Медиана | 10% дороже |
 |---|---|---|---|---|
-| студия | 741 | 36 750 | 41 800 | 52 000 |
-| 1 спальня | 1 732 | 60 000 | 75 000 | 111 900 |
-| 2 спальни | 741 | 85 000 | 130 000 | 180 000 |
-| 3 спальни | 764 | 90 000 | 115 000 | 196 260 |
-| 4+ спален | 906 | 105 000 | 145 000 | 200 000 |
+| студия | 745 | 36 750 | 41 553 | 52 000 |
+| 1 спальня | 1 736 | 60 000 | 75 000 | 111 500 |
+| 2 спальни | 744 | 85 000 | 130 000 | 180 000 |
+| 3 спальни | 768 | 90 000 | 115 000 | 195 540 |
+| 4+ спален | 913 | 105 000 | 145 000 | 200 000 |
 
-Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–16.12.2026. Зоны DLD в расчёте: Al Barsha South Fourth, Al Hebiah Fifth, Al Hebiah Third, Al Safouh Second, Al Wasl, Al Yelayiss 1, Burj Khalifa, Business Bay, Damac Hills, Dubai Investment Park Second, Dubai Marina, Dubai Maritime City, Dubai South, Dubai Water Canal, Jumeirah Village Circle, Madinat Al Mataar, Madinat Dubai Almelaheyah, Madinat Hind 4, Marsa Dubai, Tecom Site A.
+Источник: Dubai Land Department (DLD), реестр сделок; аренда — Dubai Land Department (DLD), договоры аренды Ejari. Расчёт Flatmarket. Период: 01.01.2026–17.12.2026. Зоны DLD в расчёте: Al Barsha South Fourth, Al Hebiah Fifth, Al Hebiah Third, Al Safouh Second, Al Wasl, Al Yelayiss 1, Burj Khalifa, Business Bay, Damac Hills, Dubai Investment Park Second, Dubai Marina, Dubai Maritime City, Dubai South, Dubai Water Canal, Jumeirah Village Circle, Madinat Al Mataar, Madinat Dubai Almelaheyah, Madinat Hind 4, Marsa Dubai, Tecom Site A.
 
 [← Все застройщики](README.md)

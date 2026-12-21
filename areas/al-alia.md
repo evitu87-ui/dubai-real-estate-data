@@ -8,6 +8,6 @@
 
 - [Квартиры Rockhill Tower](https://flatmarket.ru/catalog/new/kvartiry-rockhill-tower/) — от 385 628 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

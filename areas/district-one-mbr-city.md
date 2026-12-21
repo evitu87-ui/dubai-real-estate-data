@@ -11,6 +11,6 @@
 - [Вилла в District One MBR](https://flatmarket.ru/catalog/villas/villa-district-one/) — от 14 500 000 AED
 - [Виллы District One By Nakheel at MBR City](https://flatmarket.ru/catalog/villas/villy-district-one/) — от 15 125 723 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

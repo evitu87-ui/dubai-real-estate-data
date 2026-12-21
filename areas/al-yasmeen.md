@@ -8,6 +8,6 @@
 
 - [Квартиры Al Ameera Village 5](https://flatmarket.ru/catalog/new/kvartiry-al-ameera-village-5/) — от 606 829 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

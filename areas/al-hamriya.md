@@ -10,6 +10,6 @@
 - [Виллы Sharjah Waterfront City Sun Island](https://flatmarket.ru/catalog/villas/villy-sharjah-waterfront-city-sun-island/) — от 2 750 000 AED
 - [Виллы Sun Island Villas](https://flatmarket.ru/catalog/villas/villy-sun-island-villas/) — от 3 075 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

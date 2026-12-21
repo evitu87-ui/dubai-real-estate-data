@@ -23,6 +23,6 @@
 | [Al Seef](../areas/al-seef.md) | 1 | 3 551 594 |  |
 | [Rabdan](../areas/rabdan.md) | 1 | 4 100 000 |  |
 
-Источник: каталог Flatmarket, 16.12.2026; сделки — Dubai Land Department (DLD), реестр сделок (только Дубай).
+Источник: каталог Flatmarket, 17.12.2026; сделки — Dubai Land Department (DLD), реестр сделок (только Дубай).
 
 [← На главную](../README.md)

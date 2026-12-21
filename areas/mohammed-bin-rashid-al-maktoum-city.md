@@ -31,6 +31,6 @@
 - [Таунхаусы MAG Central Park](https://flatmarket.ru/catalog/townhouses/taunkhausy-mag-central-park/) — от 8 688 000 AED
 - [Коммерческая Eaton Square by Ellington Properties](https://flatmarket.ru/catalog/new/kommercheskaya-eaton-square-by-ellington-properties/)
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

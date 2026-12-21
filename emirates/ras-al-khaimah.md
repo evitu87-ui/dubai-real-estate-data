@@ -10,6 +10,6 @@
 | [Hayat Island](../areas/hayat-island.md) | 11 | 530 000 |  |
 | [Al Jazeera](../areas/al-jazeera.md) | 2 | 1 040 000 |  |
 
-Источник: каталог Flatmarket, 16.12.2026; сделки — Dubai Land Department (DLD), реестр сделок (только Дубай).
+Источник: каталог Flatmarket, 17.12.2026; сделки — Dubai Land Department (DLD), реестр сделок (только Дубай).
 
 [← На главную](../README.md)

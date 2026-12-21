@@ -12,6 +12,6 @@
 - [Виллы Sharjah Garden City](https://flatmarket.ru/catalog/villas/villy-sharjah-garden-city/) — от 1 088 000 AED
 - [Виллы Garden City](https://flatmarket.ru/catalog/new/villy-garden-city/) — от 2 985 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

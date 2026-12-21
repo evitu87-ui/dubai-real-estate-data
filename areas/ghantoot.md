@@ -16,6 +16,6 @@
 - [Виллы Y Views at Bayn](https://flatmarket.ru/catalog/new/villy-y-views-at-bayn/) — от 22 020 000 AED
 - [Виллы Ohana Sea-Front Mansion](https://flatmarket.ru/catalog/villas/villy-ohana-sea-front-mansion/) — от 98 000 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

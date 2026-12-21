@@ -8,6 +8,6 @@
 
 - [Таунхаусы Sukoon by Sanzen](https://flatmarket.ru/catalog/new/taunkhausy-sukoon-by-sanzen/) — от 2 249 794 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

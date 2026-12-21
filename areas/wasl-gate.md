@@ -10,6 +10,6 @@
 - [Квартиры Bellagio](https://flatmarket.ru/catalog/new/kvartiry-bellagio/) — от 950 000 AED
 - [Квартиры Boulevard Park at Wasl Gate](https://flatmarket.ru/catalog/new/kvartiry-boulevard-park-at-wasl-gate/) — от 1 520 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

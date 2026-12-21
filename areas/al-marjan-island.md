@@ -84,6 +84,6 @@
 - [Квартиры Nikki Beach Residences](https://flatmarket.ru/catalog/new/kvartiry-nikki-beach-residences/) — от 5 877 200 AED
 - [Виллы Danah Bay](https://flatmarket.ru/catalog/villas/villy-danah-bay/) — от 45 000 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

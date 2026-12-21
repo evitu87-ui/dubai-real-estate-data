@@ -16,6 +16,6 @@
 | [Sharjah Waterfront City](../areas/sharjah-waterfront-city.md) | 1 | 1 227 000 |  |
 | [Al Riffa](../areas/al-riffa.md) | 1 | 2 510 000 |  |
 
-Источник: каталог Flatmarket, 16.12.2026; сделки — Dubai Land Department (DLD), реестр сделок (только Дубай).
+Источник: каталог Flatmarket, 17.12.2026; сделки — Dubai Land Department (DLD), реестр сделок (только Дубай).
 
 [← На главную](../README.md)

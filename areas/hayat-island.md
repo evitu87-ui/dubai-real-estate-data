@@ -18,6 +18,6 @@
 - [Квартиры Quattro Del Mar](https://flatmarket.ru/catalog/new/kvartiry-quattro-del-mar/) — от 6 692 000 AED
 - [Квартиры Cape Hayat](https://flatmarket.ru/catalog/completed-complexes/kvartiry-cape-hayat/) — от 12 000 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

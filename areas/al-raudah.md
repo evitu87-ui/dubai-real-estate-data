@@ -9,6 +9,6 @@
 - [Квартиры AYA Beachfront Residences](https://flatmarket.ru/catalog/new/kvartiry-aya-beachfront-residences/) — от 1 084 050 AED
 - [Квартиры Sobha Aquamont](https://flatmarket.ru/catalog/new/kvartiry-sobha-aquamont/) — от 1 112 127 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

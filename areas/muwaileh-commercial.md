@@ -11,6 +11,6 @@
 - [Квартиры The Gate 5 at Sharjah](https://flatmarket.ru/catalog/new/kvartiry-the-gate-5-at-sharjah/) — от 985 000 AED
 - [Квартиры The Gate 5](https://flatmarket.ru/catalog/new/kvartiry-the-gate-5/) — от 1 640 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

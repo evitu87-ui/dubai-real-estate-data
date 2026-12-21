@@ -14,6 +14,6 @@
 - [Виллы Nawayef Heights East Hill at Hudayriyat Island Abu-Dhabi](https://flatmarket.ru/catalog/new/villy-nawayef-heights-east-hill-at-hudayriyat-island-abu-dhabi/) — от 19 300 000 AED
 - [Виллы Hudayriyat Island](https://flatmarket.ru/catalog/new/villy-hudayriyat-island/) — от 20 000 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

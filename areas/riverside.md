@@ -8,6 +8,6 @@
 
 - [Квартиры Damac Riverside Views](https://flatmarket.ru/catalog/new/kvartiry-damac-riverside-views/) — от 1 309 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

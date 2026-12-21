@@ -23,6 +23,6 @@
 - [Пентхаус Jumeirah Marsa Al Arab](https://flatmarket.ru/catalog/penthouses-in-dubai/pentkhausy-marsa-al-arab/) — от 273 975 000 AED
 - [Коммерческая Indigo Sky](https://flatmarket.ru/catalog/commercial-property/kommercheskaya-indigo-sky/)
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

@@ -23,6 +23,6 @@
 - [Квартиры Danat Al Khan Tower](https://flatmarket.ru/catalog/completed-complexes/kvartiry-danat-al-khan-tower/)
 - [Квартиры Manazil Tower 2](https://flatmarket.ru/catalog/completed-complexes/kvartiry-manazil-tower-2/)
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

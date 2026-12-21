@@ -11,6 +11,6 @@
 | [Al Heliow](../areas/al-heliow.md) | 1 | 705 038 |  |
 | [Al Yasmeen](../areas/al-yasmeen.md) | 1 | 606 829 |  |
 
-Источник: каталог Flatmarket, 16.12.2026; сделки — Dubai Land Department (DLD), реестр сделок (только Дубай).
+Источник: каталог Flatmarket, 17.12.2026; сделки — Dubai Land Department (DLD), реестр сделок (только Дубай).
 
 [← На главную](../README.md)

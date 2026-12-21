@@ -4,16 +4,16 @@
 
 | Застройщик | Сделок | Медианная цена, AED | Медиана за кв. фут, AED |
 |---|---|---|---|
-| [Emaar](emaar.md) | 2 386 | 2 800 000 | 2 541 |
-| [DAMAC](damac.md) | 2 373 | 2 300 000 | 1 730 |
+| [Emaar](emaar.md) | 2 389 | 2 800 000 | 2 542 |
+| [DAMAC](damac.md) | 2 377 | 2 300 000 | 1 730 |
 | [Binghatti](binghatti.md) | 1 253 | 1 167 999 | 2 100 |
 | [Azizi Developments](azizi-developments.md) | 1 017 | 720 000 | 1 886 |
-| [Select Group](select-group.md) | 735 | 2 150 000 | 2 649 |
-| [Danube Properties](danube-properties.md) | 717 | 2 258 900 | 4 086 |
-| [Sobha](sobha.md) | 685 | 1 799 335 | 2 259 |
+| [Select Group](select-group.md) | 736 | 2 150 000 | 2 649 |
+| [Danube Properties](danube-properties.md) | 720 | 2 257 950 | 4 086 |
+| [Sobha](sobha.md) | 686 | 1 799 668 | 2 258 |
 | [Meraas](meraas.md) | 389 | 4 187 000 | 3 280 |
-| [Nakheel](nakheel.md) | 369 | 4 364 000 | 3 247 |
-| [MAG](mag.md) | 365 | 1 210 000 | 1 582 |
+| [Nakheel](nakheel.md) | 370 | 4 364 000 | 3 247 |
+| [MAG](mag.md) | 367 | 1 200 000 | 1 581 |
 | [Deyaar](deyaar.md) | 321 | 1 200 000 | 1 668 |
 | [Ellington Properties](ellington-properties.md) | 321 | 2 944 828 | 2 508 |
 | [Samana](samana.md) | 287 | 1 332 928 | 1 397 |
@@ -23,9 +23,9 @@
 | [Expo City Dubai](expo-city-dubai.md) | 264 | 2 583 500 | 1 924 |
 | [H&H](h-h.md) | 240 | 11 149 012 | 4 612 |
 | [DP](dp.md) | 201 | 950 000 | 966 |
+| [Nshama Group](nshama-group.md) | 201 | 1 100 000 | 1 251 |
 | [Dubai South](dubai-south.md) | 200 | 1 902 162 | 1 498 |
-| [Nshama Group](nshama-group.md) | 200 | 1 105 000 | 1 250 |
-| [Wasl Properties](wasl-properties.md) | 189 | 2 489 777 | 1 961 |
+| [Wasl Properties](wasl-properties.md) | 190 | 2 486 777 | 1 954 |
 | [Bloom](bloom.md) | 136 | 957 500 | 1 504 |
 | [LIV](liv.md) | 135 | 3 900 000 | 3 145 |
 | [Arada](arada.md) | 120 | 6 945 365 | 4 472 |
@@ -33,13 +33,13 @@
 | [Tiger Group](tiger-group.md) | 65 | 532 000 | 986 |
 | [Union Properties](union-properties.md) | 65 | 2 075 000 | 1 050 |
 | [SRG Holding](srg-holding.md) | 58 | 1 493 444 | 2 906 |
-| [Triplanet Group](triplanet-group.md) | 56 | 1 112 500 | 1 659 |
+| [Triplanet Group](triplanet-group.md) | 57 | 1 125 000 | 1 668 |
 | [Titans Developers](titans-developers.md) | 48 | 492 500 | 1 018 |
 | [IFA Hotels & Resorts](ifa-hotels-resorts.md) | 47 | 4 950 000 | 2 100 |
 | [Five Holdings](five-holdings.md) | 44 | 1 115 000 | 1 599 |
 | [Ithra Dubai](ithra-dubai.md) | 41 | 9 500 000 | 4 791 |
 | [Difc Living](difc-living.md) | 38 | 10 666 000 | 5 536 |
-| [Arthur & Hardman](arthur-hardman.md) | 34 | 520 000 | 1 136 |
+| [Arthur & Hardman](arthur-hardman.md) | 36 | 507 500 | 1 103 |
 | [Rijas ACES Property](rijas-aces-property.md) | 33 | 911 020 | 1 930 |
 | [Cayan Group](cayan-group.md) | 31 | 2 725 000 | 2 057 |
 | [May Development](may-development.md) | 31 | 740 000 | 857 |

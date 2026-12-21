@@ -43,6 +43,6 @@
 - [Таунхаусы Jawaher Saadiyat](https://flatmarket.ru/catalog/townhouses/taunkhausy-jawaher-saadiyat/)
 - [Таунхаусы Saadiyat Beach Villas](https://flatmarket.ru/catalog/townhouses/taunkhausy-saadiyat-beach-villas/)
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

@@ -10,6 +10,6 @@
 - [Квартиры Fahid Beach Terraces](https://flatmarket.ru/catalog/new/kvartiry-fahid-beach-terraces/) — от 3 754 580 AED
 - [Квартиры The Beach House Fahid](https://flatmarket.ru/catalog/new/kvartiry-the-beach-house-fahid/) — от 4 397 733 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

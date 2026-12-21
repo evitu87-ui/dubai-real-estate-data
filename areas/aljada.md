@@ -25,6 +25,6 @@
 - [Квартиры il teatro Residences 1 and 2](https://flatmarket.ru/catalog/completed-complexes/kvartiry-il-teatro-residences-1-and-2/) — от 2 375 000 AED
 - [Коммерческая Arada CBD](https://flatmarket.ru/catalog/commercial-property/kommercheskaya-arada-cbd/) — от 3 997 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

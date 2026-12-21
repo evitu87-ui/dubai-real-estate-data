@@ -1,6 +1,6 @@
 # Новости, гайды и аналитика Flatmarket
 
-Превью материалов Flatmarket о недвижимости ОАЭ: 331 публикаций. Здесь — заголовок, дата и краткое описание; полные тексты — на [flatmarket.ru](https://flatmarket.ru/news/).
+Превью материалов Flatmarket о недвижимости ОАЭ: 337 публикаций. Здесь — заголовок, дата и краткое описание; полные тексты — на [flatmarket.ru](https://flatmarket.ru/news/).
 
 ## Рынок недвижимости
 
@@ -261,6 +261,9 @@
 
 ## Инвестиции и экономика
 
+- **[Доходность аренды в Дубае: как посчитать валовую и чистую доходность](https://flatmarket.ru/news/investitsii/dokhodnost-arendy-v-dubae-kak-poschitat-valovuyu-i-chistuyu-dokhodnost/)** — 20.12.2026. Как рассчитать доходность аренды в Дубае: формулы gross yield и net yield, расходы владельца, сбор DLD 4%, сервисный сбор и пример в AED.
+- **[Рефинансирование ипотеки в Дубае: когда оно действительно выгодно](https://flatmarket.ru/news/investitsii/refinansirovanie-ipoteki-v-dubae-kogda-ono-deystvitelno-vygodno/)** — 19.12.2026. Рефинансирование ипотеки в Дубае в 2026 году: когда менять банк, как считать выгоду, комиссии DLD, лимиты CBUAE и расходы на переход.
+- **[Ипотека или рассрочка в Дубае: что выгоднее покупателю в 2026 году](https://flatmarket.ru/news/investitsii/ipoteka-ili-rassrochka-v-dubae-chto-vygodnee-pokupatelyu-v-2026-godu/)** — 19.12.2026. Ипотека или рассрочка от застройщика в Дубае: сравнение первого взноса, ставок, DLD 4%, комиссий банка, рисков и расходов покупателя в 2026 году.
 - **[Готовая недвижимость или покупка на этапе строительства в Дубае: что выбрать инвестору](https://flatmarket.ru/news/investitsii/gotovaya-nedvizhimost-ili-pokupka-na-etape-stroitelstva-v-dubae-chto-vybrat-investoru/)** — 05.08.2026. Готовая недвижимость или покупка на этапе строительства в Дубае: сравнение цен, доходности, рассрочки, сборов DLD и рисков для инвестора в 2026 году.
 - **[Плюсы и минусы покупки недвижимости в Дубае: что важно инвестору](https://flatmarket.ru/news/investitsii/plyusy-i-minusy-pokupki-nedvizhimosti-v-dubae-chto-vazhno-investoru/)** — 04.08.2026. Плюсы и минусы покупки недвижимости в Дубае в 2026 году: расходы 6–8%, DLD 4%, эскроу, готовые объекты, риски и советы инвестору.
 - **[Переуступка квартиры на этапе строительства в Дубае: как продать договор](https://flatmarket.ru/news/investitsii/pereustupka-na-kotlovane-v-dubae-kak-zarabotat-i-ne-poteryat-na-assignment/)** — 04.08.2026. Как работает переуступка квартиры на этапе строительства в Дубае: Oqood, DLD 4%, NOC, расходы, условия застройщиков и проверка договора.
@@ -281,6 +284,9 @@
 
 ## Практические гайды
 
+- **[Кредитный рейтинг AECB в ОАЭ: как он влияет на ипотеку в Дубае](https://flatmarket.ru/news/pokupka-i-oformlenie/kreditnyy-reyting-aecb-v-oae-kak-on-vliyaet-na-ipoteku-v-dubae/)** — 20.12.2026. Как кредитный рейтинг AECB влияет на ипотеку в ОАЭ: шкала 300–850, отчёт за AED 84, лимиты LTV, долговая нагрузка и расходы DLD в 2026 году.
+- **[Документы для ипотеки в ОАЭ: что подготовить резиденту и нерезиденту](https://flatmarket.ru/news/pokupka-i-oformlenie/dokumenty-dlya-ipoteki-v-oae-chto-podgotovit-rezidentu-i-nerezidentu/)** — 19.12.2026. Какие документы нужны для ипотеки в ОАЭ резиденту и нерезиденту: выписки, доходы, налоги, Oqood, сбор DLD 4% и расходы на кредит.
+- **[Предодобрение ипотеки в Дубае: как получить до выбора объекта](https://flatmarket.ru/news/pokupka-i-oformlenie/predodobrenie-ipoteki-v-dubae-kak-poluchit-do-vybora-obekta/)** — 18.12.2026. Как получить предодобрение ипотеки в Дубае в 2026 году: документы, срок до 60 дней, первый взнос, лимиты LTV, DLD и расходы сделки.
 - **[Завещание на недвижимость в Дубае: как иностранцу оформить и зарегистрировать](https://flatmarket.ru/news/pokupka-i-oformlenie/zaveshchanie-na-nedvizhimost-v-dubae-kak-inostrantsu-oformit-i-zaregistrirovat/)** — 17.12.2026. Как оформить завещание на квартиру в Дубае иностранцу: DIFC Courts и Dubai Courts, цены AED 2 000–10 000, документы, Oqood и регистрация наследства.
 - **[Form F в Дубае: что проверить в договоре купли-продажи на вторичном рынке](https://flatmarket.ru/news/pokupka-i-oformlenie/form-f-v-dubae-chto-proverit-v-dogovore-kupli-prodazhi-na-vtorichnom-rynke/)** — 17.12.2026. Что входит в Form F в Дубае: MOU, депозит 10%, сбор DLD 4%, NOC, ипотека, обязанности покупателя и продавца при сделке на вторичном рынке.
 - **[Наследование недвижимости в Дубае для иностранцев: какой закон действует и зачем нужно завещание](https://flatmarket.ru/news/pokupka-i-oformlenie/nasledovanie-nedvizhimosti-v-dubae-dlya-inostrantsev-kakoy-zakon-deystvuet-i-zachem-nuzhno-zaveshcha/)** — 16.12.2026. Как наследуется недвижимость в Дубае иностранцами: закон, шариат, завещание, документы DLD, переоформление квартиры и расходы в 2026 году.

@@ -23,6 +23,6 @@
 - [Виллы Yasmina Villas at Expo Valley](https://flatmarket.ru/catalog/new/villy-yasmina-villas-at-expo-valley/) — от 6 190 000 AED
 - [Виллы MAHA Villas](https://flatmarket.ru/catalog/new/villy-maha-villas/) — от 13 000 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

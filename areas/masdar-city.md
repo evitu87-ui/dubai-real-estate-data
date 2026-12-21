@@ -19,6 +19,6 @@
 - [Квартиры Sila](https://flatmarket.ru/catalog/new/kvartiry-sila/) — от 1 561 816 AED
 - [Таунхаусы Fay Valley by Taraf](https://flatmarket.ru/catalog/new/taunkhausy-fay-valley-by-taraf/) — от 3 100 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

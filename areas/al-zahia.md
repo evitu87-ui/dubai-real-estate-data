@@ -15,6 +15,6 @@
 - [Таунхаусы Al Narjis](https://flatmarket.ru/catalog/townhouses/taunkhausy-al-narjis/) — от 2 201 000 AED
 - [Таунхаусы Al Lilac](https://flatmarket.ru/catalog/townhouses/taunkhausy-al-lilac/)
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

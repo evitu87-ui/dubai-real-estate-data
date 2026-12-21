@@ -9,6 +9,6 @@
 - [Квартиры Avenue Park Towers](https://flatmarket.ru/catalog/new/kvartiry-avenue-park-towers/) — от 2 118 777 AED
 - [Квартиры Nine Collective](https://flatmarket.ru/catalog/new/kvartiry-nine-collective/) — от 4 400 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

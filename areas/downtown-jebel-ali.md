@@ -14,6 +14,6 @@
 - [Квартиры Eleve](https://flatmarket.ru/catalog/new/kvartiry-eleve/) — от 1 507 979 AED
 - [Квартиры The Galleries](https://flatmarket.ru/catalog/completed-complexes/kvartiry-the-galleries/) — от 2 400 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

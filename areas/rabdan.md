@@ -8,6 +8,6 @@
 
 - [Виллы Mangrove Village](https://flatmarket.ru/catalog/villas/villy-mangrove-village/) — от 4 100 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

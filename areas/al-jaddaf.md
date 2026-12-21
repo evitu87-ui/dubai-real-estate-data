@@ -29,6 +29,6 @@
 - [Пентаусы The Ritz-Carlton Residence](https://flatmarket.ru/catalog/new/pentausy-v-the-ritz-carlton-residence-/) — от 11 000 000 AED
 - [Виллы The Ritz-Carlton Mansions](https://flatmarket.ru/catalog/new/villy-v-the-ritz-carlton-mansion-/) — от 169 000 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

@@ -8,6 +8,6 @@
 
 - [Квартиры Blue Beach Residence](https://flatmarket.ru/catalog/new/kvartiry-blue-beach-residence/) — от 1 227 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

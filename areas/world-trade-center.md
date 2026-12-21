@@ -15,6 +15,6 @@
 - [Апартаменты в отеле One&Only One Za'abeel Private Homes](https://flatmarket.ru/catalog/apartamenty-v-otele/apartamenty-v-otele-one-only-one-za-abeel-private-homes-/) — от 7 946 000 AED
 - [Квартиры Jumeirah Residences Emirates Towers](https://flatmarket.ru/catalog/new/kvartiry-jumeirah-residences-emirates-towers/) — от 20 663 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

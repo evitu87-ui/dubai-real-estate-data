@@ -7,6 +7,6 @@
 | [Siniya Island](../areas/siniya-island.md) | 16 | 1 335 490 |  |
 | [Al Raudah](../areas/al-raudah.md) | 2 | 1 084 050 |  |
 
-Источник: каталог Flatmarket, 16.12.2026; сделки — Dubai Land Department (DLD), реестр сделок (только Дубай).
+Источник: каталог Flatmarket, 17.12.2026; сделки — Dubai Land Department (DLD), реестр сделок (только Дубай).
 
 [← На главную](../README.md)

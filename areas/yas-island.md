@@ -46,6 +46,6 @@
 - [Виллы Balghaiylam at Yas Island](https://flatmarket.ru/catalog/new/villy-balghaiylam-at-yas-island/) — от 20 000 000 AED
 - [Виллы West Yas](https://flatmarket.ru/catalog/villas/villy-west-yas/)
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

@@ -16,6 +16,6 @@
 - [Виллы Sea Glints](https://flatmarket.ru/catalog/villas/villy-sea-glints/) — от 29 500 000 AED
 - [Виллы Sea Glints Mansions](https://flatmarket.ru/catalog/villas/villy-sea-glints-mansions/) — от 33 286 352 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

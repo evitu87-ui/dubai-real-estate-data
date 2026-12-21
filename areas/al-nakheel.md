@@ -9,6 +9,6 @@
 - [Квартиры Julphar Towers](https://flatmarket.ru/catalog/completed-complexes/kvartiry-julphar-towers/) — от 400 000 AED
 - [Квартиры Dusit Thani Residences Ajman](https://flatmarket.ru/catalog/new/kvartiry-dusit-thani-residences-ajman/) — от 2 090 753 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

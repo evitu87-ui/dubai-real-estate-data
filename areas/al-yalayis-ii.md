@@ -10,6 +10,6 @@
 - [Виллы Damac Islands Phase 1 and 2](https://flatmarket.ru/catalog/new/villy-damac-islands-phase-1-and-2/) — от 2 994 000 AED
 - [Виллы Serro 2 The Heights](https://flatmarket.ru/catalog/new/villy-serro-2-the-heights/) — от 6 744 888 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

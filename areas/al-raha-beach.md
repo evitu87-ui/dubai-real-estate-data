@@ -17,6 +17,6 @@
 - [Квартиры Hilton Residences at Al Raha](https://flatmarket.ru/catalog/new/kvartiry-hilton-residences-at-al-raha/) — от 2 500 000 AED
 - [Виллы BRABUS Island Villas at Al Raha Abu Dhabi](https://flatmarket.ru/catalog/new/villy-brabus-island-villas-at-al-raha-abu-dhabi/) — от 3 500 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

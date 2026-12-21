@@ -14,6 +14,6 @@
 - [Вилла Asora Bay Ocean Mansions at La Mer Jumeirah 1](https://flatmarket.ru/catalog/new/kvartiry-asora-bay-ocean-mansions-at-la-mer-jumeirah-1/) — от 350 000 000 AED
 - [Виллы Jumeirah Asora Bay](https://flatmarket.ru/catalog/new/villy-jumeirah-asora-bay/) — от 350 000 000 AED
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)

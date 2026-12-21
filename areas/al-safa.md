@@ -14,6 +14,6 @@
 - [Пентхаусы One Casa by AHS Properties](https://flatmarket.ru/catalog/new/pentkhausy-one-casa-by-ahs-properties/) — от 23 500 000 AED
 - [Коммерческая Mardoof](https://flatmarket.ru/catalog/commercial-property/kommercheskaya-mardoof/)
 
-Источник: каталог Flatmarket, 16.12.2026.
+Источник: каталог Flatmarket, 17.12.2026.
 
 [← Все районы](../README.md#районы)
